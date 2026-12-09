@@ -413,17 +413,17 @@ nav button{padding:7px 14px;cursor:pointer;border:0;border-radius:6px;background
   <div class="body">
     <table class="dec s10">
       <tr><th>Thành phần</th><th>Vì sao / giá trị</th><th>Bằng chứng</th></tr>
-      <tr><td><b>FastAPI + BERT-base FP32, CPU</b></td><td>Gợi ý hiện gần như ngay khi mở tin, không cần GPU. Giữ FP32 vì INT8 lệch ở ranh giới hoàn tiền.</td><td>p50 119,55 ms · p95 131,61 ms (30 request)</td></tr>
-      <tr><td><b>Chuyển theo bộ phận</b></td><td>Cộng xác suất các intent cùng bộ phận: sai intent vẫn đến đúng người.</td><td>Challenge: intent 40/48 → bộ phận 46/48</td></tr>
-      <tr><td><b>Nhân viên xác nhận, chuyển kèm lý do</b></td><td>Score chưa đáng tin; câu ngoài phạm vi cần lối thoát về Chăm sóc khách hàng chung.</td><td>21/22 câu mơ hồ / ngoài phạm vi vào bộ phận chuyên môn</td></tr>
-      <tr><td><b>Báo lỗi JSONL</b></td><td>Dữ liệu train lấy từ lỗi thật, nhắm đúng chỗ model sai, thay vì sinh câu tổng hợp.</td><td>Mỗi dòng: câu gốc, dự đoán, nhãn / bộ phận nhân viên chọn, lý do</td></tr>
-      <tr><td><b>Kiểm SHA-256, input lỗi → 422</b></td><td>Chắc chắn phục vụ đúng model đã đánh giá; input xấu không vào model.</td><td>Rỗng, toàn khoảng trắng, &gt; 2.000 ký tự đều trả 422</td></tr>
+      <tr><td><b>1. FastAPI + BERT-base FP32, CPU</b></td><td>Gợi ý hiện gần như ngay khi mở tin, không cần GPU. Giữ FP32 vì INT8 lệch ở ranh giới hoàn tiền.</td><td>p50 119,55 ms · p95 131,61 ms (30 request)</td></tr>
+      <tr><td><b>2. Chuyển theo bộ phận</b></td><td>Cộng xác suất các intent cùng bộ phận: sai intent vẫn đến đúng người.</td><td>Challenge: intent 40/48 → bộ phận 46/48</td></tr>
+      <tr><td><b>3. Nhân viên xác nhận, chuyển kèm lý do</b></td><td>Score chưa đáng tin; câu ngoài phạm vi cần lối thoát về Chăm sóc khách hàng chung.</td><td>21/22 câu mơ hồ / ngoài phạm vi vào bộ phận chuyên môn</td></tr>
+      <tr><td><b>4. Báo lỗi JSONL</b></td><td>Dữ liệu train lấy từ lỗi thật, nhắm đúng chỗ model sai, thay vì sinh câu tổng hợp.</td><td>Mỗi dòng: câu gốc, dự đoán, nhãn / bộ phận nhân viên chọn, lý do</td></tr>
+      <tr><td><b>5. Kiểm SHA-256, input lỗi → 422</b></td><td>Chắc chắn phục vụ đúng model đã đánh giá; input xấu không vào model.</td><td>Rỗng, toàn khoảng trắng, &gt; 2.000 ký tự đều trả 422</td></tr>
     </table>
     <p class="note" style="font-size:1.35cqw;margin-top:1.4cqw"><b>Giới hạn:</b> latency đo trên API bản trước (chỉ gợi ý intent), chưa đo lại bản help desk; hàng chờ lưu trong bộ nhớ, chưa có đăng nhập và phân quyền.</p>
   </div>
   <span class="pill">▶ Demo: help desk 4 bộ phận</span>
   <div class="foot"><span class="who">Lê Thị Minh Tâm</span><span class="rule"></span></div>
-  <aside>Em triển khai theo đúng những gì đánh giá chỉ ra. API FastAPI chạy BERT-base bản gốc trên CPU, khoảng 120 mili giây một câu, đủ nhanh để gợi ý hiện ngay khi nhân viên mở tin mà không cần GPU. Tin được chuyển theo bộ phận như vừa đo. Nhân viên xác nhận, hoặc chuyển bộ phận kèm lý do, vì score chưa đáng tin. Mỗi lần chuyển hay sửa được ghi thành báo lỗi, là dữ liệu train lấy từ lỗi thật. API kiểm SHA-256 để chắc đang chạy đúng model đã đánh giá. Giới hạn: latency đo trên bản API trước, và hàng chờ chỉ lưu trong bộ nhớ. Bây giờ em demo.</aside>
+  <aside>Phần triển khai gồm năm ý, mỗi ý giải một vấn đề em đã đo được. Một, phục vụ model: API FastAPI chạy BERT-base bản gốc trên CPU, khoảng 120 mili giây một câu, đủ nhanh để gợi ý hiện ngay khi nhân viên mở tin mà không cần GPU. Hai, chuyển bộ phận: hệ thống cộng xác suất các intent cùng bộ phận, nên sai intent vẫn đến đúng người. Ba, người xác nhận: nhân viên xác nhận, hoặc chuyển bộ phận kèm lý do, vì score chưa đáng tin. Bốn, vòng phản hồi: mỗi lần chuyển hay sửa được ghi thành báo lỗi, để train lại đúng chỗ model sai. Năm, an toàn: API kiểm SHA-256 để chắc đang chạy đúng model đã đánh giá, và trả lỗi 422 khi input không hợp lệ. Giới hạn: latency đo trên bản API trước, và hàng chờ chỉ lưu trong bộ nhớ. Bây giờ em demo.</aside>
 </section>
 
 <section class="slide">
@@ -454,7 +454,7 @@ nav button{padding:7px 14px;cursor:pointer;border:0;border-radius:6px;background
     </table>
   </div>
   <div class="foot"><span class="who">Lê Thị Minh Tâm</span><span class="rule"></span></div>
-  <aside>Bảng này tóm tắt các quyết định chính, lý do và cái giá của từng quyết định; chi tiết em đã trình bày ở các slide trước.</aside>
+  <aside>Qua bài này, em học được cách triển khai một dự án theo vòng lặp: làm baseline, tự xây bộ kiểm thử để phát hiện lỗi, phân tích nguyên nhân rồi sửa có đối chứng; và tư duy làm sản phẩm: đo theo cách doanh nghiệp vận hành, biết cái giá của từng lựa chọn, giữ con người ở chỗ model chưa đáng tin. Điều em còn phải đào sâu là xử lý câu ngoài phạm vi, câu phủ định, và đánh giá trên tin nhắn khách hàng thật.</aside>
 </section>
 
 <section class="slide">
