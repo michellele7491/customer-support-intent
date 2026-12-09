@@ -1,0 +1,22 @@
+{
+  "scope": "train split only; counts of sentences per intent",
+  "train_rows": {
+    "cancel_order": 294,
+    "change_shipping_address": 671,
+    "check_refund_policy": 678,
+    "contact_human_agent": 677,
+    "get_refund": 633,
+    "payment_issue": 694,
+    "track_order": 531,
+    "track_refund": 478
+  },
+  "order_number_placeholder": {
+    "cancel_order": 272,
+    "track_order": 511
+  },
+  "word_order": {
+    "cancel_order": 280,
+    "get_refund": 11,
+    "track_order": 521
+  }
+}

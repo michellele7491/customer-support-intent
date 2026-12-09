@@ -1,0 +1,161 @@
+{
+  "config": {
+    "run_id": "routing_v1",
+    "source_run": "bert_base_aug_v2",
+    "note": "Department mapping and acceptance rules fixed before counting. No model is retrained or re-run; only saved predictions are re-aggregated.",
+    "departments": {
+      "orders_shipping": [
+        "cancel_order",
+        "change_shipping_address",
+        "track_order"
+      ],
+      "refunds": [
+        "check_refund_policy",
+        "get_refund",
+        "track_refund"
+      ],
+      "payments": [
+        "payment_issue"
+      ],
+      "general_support": [
+        "contact_human_agent"
+      ]
+    },
+    "routing_rule": "department with the highest summed softmax probability; when probabilities are not saved, the department of the top intent",
+    "manual_triage": "general_support queue handles out-of-scope, ambiguous and low-confidence messages",
+    "unsupported_slices": {
+      "ambiguous": "correct if routed to general_support (manual triage)",
+      "out_of_scope": "correct if routed to general_support (manual triage)",
+      "multiple": "acceptable if routed to general_support or to any department of the expected intents"
+    },
+    "thresholds_reported": [
+      0.5,
+      0.7,
+      0.9
+    ],
+    "threshold_policy": "descriptive only: department score below the threshold goes to manual triage; no threshold is selected on challenge_v1",
+    "sets": {
+      "validation": "reports/experiments/bert_base_aug_v2/validation_predictions.jsonl",
+      "test": "reports/experiments/test_final_v1/predictions.jsonl",
+      "challenge_v1": "reports/experiments/challenge_v1/bert_base_aug_v2_predictions.jsonl"
+    }
+  },
+  "config_sha256": "bae51129f5a4e7ced2a561a5ae8e82e9a05c626ca0ec84d1ddfb1e3989f88852",
+  "script_sha256": "38a848a16bd6d7baf6c82a595d918acfb245e0e916e27a299eb42f78f9cccd71",
+  "inputs_sha256": {
+    "validation": "c707897adf2bfe02b19feda5350e12dbb99743a2a362a7594ab18b027c824430",
+    "test": "5000180eb24f8dc68741410458dd99665d2d89004a85b4f599c8f59890109434",
+    "challenge_v1": "af84186704d24d7b1384fc7347ff4d1b1008573538d6900b2a9720c048a9961a"
+  },
+  "test_used_for_decisions": false,
+  "validation": {
+    "n": 1002,
+    "intent_correct": 1001,
+    "department_correct": 1002,
+    "department_macro_f1": 1.0,
+    "intent_errors": 1,
+    "intent_errors_same_department": 1,
+    "intent_errors_cross_department": 0,
+    "routing_errors_with_correct_intent": 0,
+    "cross_department_errors": []
+  },
+  "test": {
+    "n": 1001,
+    "intent_correct": 999,
+    "department_correct": 1001,
+    "department_macro_f1": 1.0,
+    "intent_errors": 2,
+    "intent_errors_same_department": 2,
+    "intent_errors_cross_department": 0,
+    "routing_errors_with_correct_intent": 0,
+    "cross_department_errors": []
+  },
+  "challenge_v1": {
+    "n": 48,
+    "intent_correct": 40,
+    "department_correct": 46,
+    "department_macro_f1": 0.9444337194337195,
+    "intent_errors": 8,
+    "intent_errors_same_department": 6,
+    "intent_errors_cross_department": 2,
+    "routing_errors_with_correct_intent": 0,
+    "cross_department_errors": [
+      {
+        "id": "eval-v1-024",
+        "text": "I have no refund to track. Does your policy cover goods damaged on arrival?",
+        "true": "check_refund_policy",
+        "predicted": "payment_issue",
+        "true_department": "refunds",
+        "routed": "payments"
+      },
+      {
+        "id": "eval-v1-042",
+        "text": "Do not change the delivery address. Help me resolve the error when paying.",
+        "true": "payment_issue",
+        "predicted": "change_shipping_address",
+        "true_department": "payments",
+        "routed": "orders_shipping"
+      }
+    ],
+    "negation": {
+      "n": 16,
+      "intent_correct": 11,
+      "department_correct": 14
+    },
+    "unsupported": {
+      "ambiguous": {
+        "n": 12,
+        "acceptable_without_threshold": 1,
+        "routed_to": {
+          "refunds": 4,
+          "orders_shipping": 7,
+          "general_support": 1
+        }
+      },
+      "out_of_scope": {
+        "n": 10,
+        "acceptable_without_threshold": 0,
+        "routed_to": {
+          "orders_shipping": 7,
+          "refunds": 3
+        }
+      },
+      "multiple": {
+        "n": 10,
+        "acceptable_without_threshold": 10,
+        "routed_to": {
+          "orders_shipping": 5,
+          "general_support": 2,
+          "refunds": 2,
+          "payments": 1
+        }
+      }
+    },
+    "thresholds": {
+      "0.5": {
+        "single_auto_correct": 46,
+        "single_auto_wrong": 2,
+        "single_to_triage": 0,
+        "unsupported_to_triage": 3,
+        "unsupported_auto_acceptable": 10,
+        "unsupported_auto_misrouted": 19
+      },
+      "0.7": {
+        "single_auto_correct": 45,
+        "single_auto_wrong": 2,
+        "single_to_triage": 1,
+        "unsupported_to_triage": 5,
+        "unsupported_auto_acceptable": 10,
+        "unsupported_auto_misrouted": 17
+      },
+      "0.9": {
+        "single_auto_correct": 42,
+        "single_auto_wrong": 1,
+        "single_to_triage": 5,
+        "unsupported_to_triage": 11,
+        "unsupported_auto_acceptable": 9,
+        "unsupported_auto_misrouted": 12
+      }
+    }
+  }
+}

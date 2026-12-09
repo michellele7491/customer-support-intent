@@ -1,0 +1,164 @@
+{
+  "scope": "validation only",
+  "accuracy": 0.999001996007984,
+  "macro_f1": 0.9984698965031118,
+  "correct": 1001,
+  "n": 1002,
+  "classification_report": {
+    "cancel_order": {
+      "precision": 1.0,
+      "recall": 0.984375,
+      "f1-score": 0.9921259842519685,
+      "support": 64.0
+    },
+    "change_shipping_address": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 144.0
+    },
+    "check_refund_policy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 146.0
+    },
+    "contact_human_agent": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 146.0
+    },
+    "get_refund": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 136.0
+    },
+    "payment_issue": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 149.0
+    },
+    "track_order": {
+      "precision": 0.991304347826087,
+      "recall": 1.0,
+      "f1-score": 0.9956331877729258,
+      "support": 114.0
+    },
+    "track_refund": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 103.0
+    },
+    "accuracy": 0.999001996007984,
+    "macro avg": {
+      "precision": 0.9989130434782609,
+      "recall": 0.998046875,
+      "f1-score": 0.9984698965031118,
+      "support": 1002.0
+    },
+    "weighted avg": {
+      "precision": 0.9990106743035667,
+      "recall": 0.999001996007984,
+      "f1-score": 0.9990002459064267,
+      "support": 1002.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      63,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      144,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      146,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      146,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      136,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      149,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      114,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      103
+    ]
+  ],
+  "current_invocation_train_seconds": 87.82623818699994,
+  "peak_cuda_allocated_gib": 1.6583056449890137,
+  "best_checkpoint": "/content/drive/MyDrive/Project/customer-support-runs/bert_base_aug_v2/checkpoints/checkpoint-873",
+  "training_metrics": {
+    "train_runtime": 87.2461,
+    "train_samples_per_second": 160.099,
+    "train_steps_per_second": 10.006,
+    "total_flos": 152805865739904.0,
+    "train_loss": 0.2751445004210849,
+    "epoch": 2.9693877551020407
+  },
+  "test_evaluated": false
+}

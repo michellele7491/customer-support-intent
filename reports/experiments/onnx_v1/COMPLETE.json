@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "files": {
+    "spec.json": "46feb2add42f0d17ce0373f4aed258ea5b6aaef43688b40e755e8e83bf8e2fdf",
+    "model_fp32.onnx": "61bb42dba618135b565aa4a8380ced32a574d9a1815fd4b9e1a0e000cf007dac",
+    "model_int8.onnx": "182e7db544fdab53574610477aeaf6aae56bcd2fc9d33695f8f94651f4cd9e2f",
+    "metrics.json": "f3f45bcc60ff8db925d299e72862303eb63c6a12a75438c708c3a0f6a1184867",
+    "environment.json": "48506bcfc8ba6a5c986396c31ead3bcfa42ee3b254c8b543f9d11aea05a195cb"
+  }
+}

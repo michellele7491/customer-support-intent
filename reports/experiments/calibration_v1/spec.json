@@ -1,0 +1,59 @@
+{
+  "config": {
+    "run_id": "calibration_v1",
+    "source_run": "bert_base_aug_v2",
+    "model_sha256": "5c99c51267a6e42fb5e20997811949b068a911cd43e2f6c99faf33d9f9e9cc6d",
+    "max_length": 96,
+    "batch_size": 32,
+    "calibration": {
+      "method": "temperature scaling, one scalar T fitted by minimising negative log-likelihood",
+      "fit_set": "validation",
+      "temperature_search": {
+        "min": 0.05,
+        "max": 20.0,
+        "grid_points": 400
+      },
+      "ece_bins": 15,
+      "report_sets": [
+        "validation",
+        "challenge_v1_single"
+      ]
+    },
+    "out_of_scope": {
+      "in_scope": "challenge_v1 single-intent rows (48)",
+      "out_of_scope": "challenge_v1 ambiguous + out_of_scope rows (22)",
+      "multiple_intents": "reported separately (10)",
+      "score": "maximum softmax probability, before and after temperature scaling",
+      "thresholds_reported": [
+        0.5,
+        0.7,
+        0.9
+      ],
+      "threshold_policy": "descriptive only; no threshold is selected on challenge_v1"
+    },
+    "placeholder_probe": {
+      "file": "data/probes/placeholder_v1.jsonl",
+      "reference_variant": "placeholder",
+      "variants": [
+        "placeholder",
+        "numeric",
+        "alphanumeric",
+        "hash_long"
+      ]
+    },
+    "test_accessed": false,
+    "note": "Decided before running: temperature is fitted on validation only; challenge_v1 and the probe are evaluation only; the held-out test split is not read. The probe sentences and labels were written before inference."
+  },
+  "config_sha256": "5521e83adc2568f163cec4cdcfe13d5ca8b3f1355603f8393ee26c9481642a97",
+  "script_sha256": "7d4ee494630ab0d7f38a98343a65b7d38c6bbfe319956efef3c722211de51e92",
+  "probe_sha256": "1e75c9be3e12cd0e5d609c4180e8495f34d2685bd483c055fed45df7be73fe9d",
+  "source_artifacts": {
+    "config.json": "797c8f01a5c04d0f3480feaf2e910180191cb985a4e936533782bd8f83744985",
+    "model.safetensors": "5c99c51267a6e42fb5e20997811949b068a911cd43e2f6c99faf33d9f9e9cc6d",
+    "tokenizer_config.json": "1f92c93d2e31974acffab86d48e80a9357acb18c68346c5472ef1d12c72d5d77",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "tokenizer.json": "d542861653d0d204783c94395fdf32eef9e800d5fa565a2892c3f1375aa835e9",
+    "training_args.bin": "fb4309f4ef256c602a35c0aba76764ed05376ade6f66d8a0385865c1bce77ea7"
+  }
+}

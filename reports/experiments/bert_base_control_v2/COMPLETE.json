@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "smoke": false,
+  "test_evaluated": false,
+  "artifacts": {
+    "config.json": "797c8f01a5c04d0f3480feaf2e910180191cb985a4e936533782bd8f83744985",
+    "model.safetensors": "4d0d76c58e0d34a8464863a88e03a329a2cced02453a1861ec73475e7565aea9",
+    "tokenizer_config.json": "1f92c93d2e31974acffab86d48e80a9357acb18c68346c5472ef1d12c72d5d77",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "tokenizer.json": "d542861653d0d204783c94395fdf32eef9e800d5fa565a2892c3f1375aa835e9",
+    "training_args.bin": "46d4cd4634b8664fee361b55c93906cdb0a642f6e99e80e416068d2233cb6f84"
+  }
+}

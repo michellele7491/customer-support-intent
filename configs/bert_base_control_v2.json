@@ -1,0 +1,17 @@
+{
+  "run_id": "bert_base_control_v2",
+  "model": "google-bert/bert-base-uncased",
+  "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+  "seed": 20261123,
+  "epochs": 3,
+  "batch_size": 16,
+  "eval_batch_size": 32,
+  "max_length": 96,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "fp16": true,
+  "augmentation": null,
+  "max_steps": 873,
+  "evaluation_steps": 291
+}

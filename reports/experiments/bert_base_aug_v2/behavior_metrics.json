@@ -1,0 +1,26 @@
+{
+  "ambiguous": {
+    "n": 4,
+    "correct": null
+  },
+  "multiple": {
+    "n": 4,
+    "correct": null
+  },
+  "negation": {
+    "n": 8,
+    "correct": 5
+  },
+  "out_of_scope": {
+    "n": 4,
+    "correct": null
+  },
+  "paraphrase": {
+    "n": 8,
+    "correct": 7
+  },
+  "typo": {
+    "n": 8,
+    "correct": 6
+  }
+}

@@ -1,0 +1,132 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Customer Support Intent</title>
+<style>
+body{font:15px system-ui,Arial,sans-serif;background:#f4f6fa;color:#17243a;margin:0}
+main{max-width:1180px;margin:0 auto;padding:20px 24px 48px}
+h1{font-size:24px;margin:8px 0 4px}h2{font-size:18px;margin:0 0 12px}
+.muted,small{color:#52627a}.warning{color:#914600}
+section{background:#fff;border:1px solid #dce3ef;border-radius:12px;padding:18px;margin:14px 0}
+.layout{display:grid;grid-template-columns:360px 1fr;gap:16px;align-items:start}
+textarea,select{box-sizing:border-box;width:100%;padding:10px;border:1px solid #aebbd0;border-radius:8px;font:inherit;background:#fff}
+button{background:#245bd5;color:#fff;border:0;padding:9px 14px;border-radius:8px;cursor:pointer;font:inherit}
+button.ghost{background:#fff;color:#245bd5;border:1px solid #245bd5}
+button.warn{background:#fff;color:#a4400c;border:1px solid #d9772f}
+button:disabled{opacity:.5;cursor:default}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chips button{font-size:12px;padding:5px 9px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tab{background:#eef3fc;color:#17243a;border:1px solid #cfdbf2}.tab.active{background:#245bd5;color:#fff;border-color:#245bd5}
+.badge{display:inline-block;min-width:18px;padding:0 6px;margin-left:6px;border-radius:9px;background:#e8601c;color:#fff;font-size:12px;text-align:center}
+.tab.active .badge{background:#fff;color:#245bd5}
+.ticket{border:1px solid #dce3ef;border-radius:10px;padding:14px;margin:10px 0}
+.ticket.confirmed{background:#f3faf4;border-color:#b9dfc0}
+.msg{font-size:16px;margin:0 0 8px;white-space:pre-wrap}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.row select{width:auto;min-width:200px}
+.pill{display:inline-block;padding:2px 8px;border-radius:10px;background:#eef3fc;font-size:12px;margin-right:4px}
+.hist{font-size:12px;color:#52627a;margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:7px;border-bottom:1px solid #eee;text-align:left;vertical-align:top}
+#notice{min-height:20px}
+@media(max-width:860px){.layout{grid-template-columns:1fr}}
+</style>
+<main>
+<h1>Trung tâm hỗ trợ khách hàng · mô phỏng</h1>
+<p class="muted">Model gợi ý intent và tự chuyển tin nhắn đến bộ phận phụ trách. Nhân viên bộ phận xác nhận intent, hoặc chuyển sang bộ phận khác; mỗi lần chuyển được ghi lại làm dữ liệu báo lỗi để cải thiện model.</p>
+<div class="layout">
+<section>
+<h2>Khách hàng gửi yêu cầu</h2>
+<label for="text" class="muted">Tin nhắn tiếng Anh</label>
+<textarea id="text" rows="5" maxlength="2000" placeholder="Where is my order?"></textarea>
+<div class="chips" id="samples"></div>
+<button id="send">Gửi yêu cầu</button>
+<p id="notice" role="status"></p>
+<small>Không nhập dữ liệu cá nhân hoặc thông tin thanh toán. Hàng chờ và báo lỗi chỉ nằm trong bộ nhớ server, mất khi tắt server.</small>
+</section>
+<section>
+<h2>Hộp thư bộ phận</h2>
+<div class="tabs" id="tabs"></div>
+<p class="muted" id="account"></p>
+<div id="inbox"></div>
+<p class="warning">Score chưa hiệu chỉnh thành xác suất đúng. Model có thể sai với phủ định, nhiều ý định hoặc nội dung ngoài phạm vi; luôn kiểm tra trước khi xử lý.</p>
+</section>
+</div>
+<section>
+<h2>Báo lỗi cho model <span class="badge" id="reportCount">0</span></h2>
+<p class="muted">Ghi lại khi nhân viên chuyển tin nhắn sang bộ phận khác hoặc sửa intent. Tải về dạng JSONL để rà soát nhãn và bổ sung dữ liệu train.</p>
+<table><thead><tr><th>Loại</th><th>Tin nhắn</th><th>Model đoán</th><th>Nhân viên sửa</th><th>Lý do</th></tr></thead><tbody id="reports"></tbody></table>
+<div class="row"><button class="ghost" id="export">Tải dữ liệu báo lỗi (JSONL)</button></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const SAMPLES=['My card payment keeps failing at checkout.','Do not cancel my order. I only want to know where it is.','What will the weather be like tomorrow?'];
+let DEPTS=[],REASONS={},NAME={},current='orders_shipping';
+const pct=x=>x==null?'':(x*100).toFixed(1)+'%';
+const el=(tag,attrs={},text)=>{const e=document.createElement(tag);Object.assign(e,attrs);if(text!=null)e.textContent=text;return e};
+async function call(path,options){const r=await fetch(path,options);if(!r.ok){let detail='';try{detail=(await r.json()).detail}catch(e){}throw Error('Lỗi HTTP '+r.status+(detail?': '+JSON.stringify(detail):''))}return r.json()}
+const post=(path,body)=>call(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+
+async function init(){
+  const data=await call('departments');DEPTS=data.departments;REASONS=data.transfer_reasons;
+  for(const d of DEPTS)NAME[d.id]=d.name;
+  for(const s of SAMPLES){const b=el('button',{className:'ghost'},s.length>34?s.slice(0,32)+'…':s);b.title=s;b.onclick=()=>{$('text').value=s};$('samples').append(b)}
+  await refresh();
+}
+async function refresh(){
+  const all=(await call('tickets')).tickets;
+  $('tabs').replaceChildren();
+  for(const d of DEPTS){
+    const open=all.filter(t=>t.department===d.id&&t.status==='open').length;
+    const b=el('button',{className:'tab'+(d.id===current?' active':'')},d.name);
+    if(open)b.append(el('span',{className:'badge'},String(open)));
+    b.onclick=()=>{current=d.id;refresh()};$('tabs').append(b);
+  }
+  $('account').textContent='Đang đăng nhập: tài khoản bộ phận '+NAME[current]+' (mô phỏng)';
+  const mine=all.filter(t=>t.department===current);
+  $('inbox').replaceChildren(...(mine.length?mine.map(card):[el('p',{className:'muted'},'Chưa có tin nhắn nào trong hộp thư này.')]));
+  const fb=await call('feedback');$('reportCount').textContent=fb.count;
+  $('reports').replaceChildren(...fb.reports.map(r=>{const tr=el('tr');
+    const fix=r.type==='misroute'?NAME[r.to_department]:r.corrected_intent;
+    const guess=r.type==='misroute'?NAME[r.from_department]+' ('+r.predicted_intent+')':r.predicted_intent+' · '+pct(r.predicted_score);
+    for(const v of [r.type==='misroute'?'Chuyển sai bộ phận':'Sửa intent',r.text,guess,fix,r.reason?REASONS[r.reason]:'—'])tr.append(el('td',{},v));return tr}));
+}
+function card(t){
+  const box=el('div',{className:'ticket'+(t.status==='confirmed'?' confirmed':'')});
+  box.append(el('p',{className:'msg'},t.text));
+  const info=el('div');
+  info.append(el('span',{className:'pill'},'Model: '+t.predicted_intent+' · '+pct(t.predicted_score)));
+  if(t.department_score!=null)info.append(el('span',{className:'pill'},'Điểm bộ phận '+NAME[t.routed_department]+': '+pct(t.department_score)));
+  box.append(info);
+  box.append(el('div',{className:'hist'},'Top-3: '+t.top_intents.map(x=>x.intent+' '+pct(x.score)).join(' · ')));
+  if(t.status==='confirmed'){
+    box.append(el('p',{},'Đã xác nhận: '+t.confirmed_intent+'. Không có thao tác tự động nào được thực hiện.'));
+  }else{
+    const dept=DEPTS.find(d=>d.id===current);
+    const row1=el('div',{className:'row'});
+    const choice=el('select');for(const i of dept.intents)choice.append(el('option',{value:i},i));
+    if(dept.intents.includes(t.predicted_intent))choice.value=t.predicted_intent;
+    const ok=el('button',{},'Xác nhận intent');
+    ok.onclick=()=>act(()=>post('tickets/'+t.id+'/confirm',{intent:choice.value}),'Đã xác nhận '+choice.value+'.');
+    row1.append(el('span',{className:'muted'},'Intent:'),choice,ok);box.append(row1);
+    const row2=el('div',{className:'row'});
+    const reason=el('select');for(const [k,v] of Object.entries(REASONS))reason.append(el('option',{value:k},v));
+    row2.append(el('span',{className:'muted'},'Không thuộc bộ phận này? Lý do:'),reason);
+    for(const d of DEPTS.filter(d=>d.id!==current)){
+      const b=el('button',{className:'warn'},'→ '+d.name);
+      b.onclick=()=>act(()=>post('tickets/'+t.id+'/transfer',{to_department:d.id,reason:reason.value}),'Đã chuyển sang '+d.name+' và ghi báo lỗi cho model.');
+      row2.append(b);
+    }
+    box.append(row2);
+  }
+  const hist=t.history.map(h=>h.event==='routed'?'Model chuyển đến '+NAME[h.to]:h.event==='transferred'?'Chuyển '+NAME[h.from]+' → '+NAME[h.to]+' ('+REASONS[h.reason]+')':'Xác nhận '+h.intent);
+  box.append(el('div',{className:'hist'},hist.join(' · ')));
+  return box;
+}
+async function act(fn,message){try{await fn();$('notice').textContent=message;await refresh()}catch(e){$('notice').textContent=e.message}}
+$('send').onclick=async()=>{
+  const text=$('text').value.trim();if(!text){$('notice').textContent='Nhập một yêu cầu tiếng Anh.';return}
+  $('send').disabled=true;$('notice').textContent='Đang phân tích…';
+  try{const t=await post('tickets',{text});current=t.department;$('text').value='';
+    $('notice').textContent='Đã chuyển đến bộ phận '+NAME[t.department]+' · intent gợi ý '+t.predicted_intent+(t.department_score!=null?' · điểm bộ phận '+pct(t.department_score):'');
+    await refresh()}catch(e){$('notice').textContent=e.message}finally{$('send').disabled=false}};
+$('export').onclick=()=>{window.location.href='feedback.jsonl'};
+init().catch(e=>{$('notice').textContent='Không kết nối được server: '+e.message});
+</script></html>

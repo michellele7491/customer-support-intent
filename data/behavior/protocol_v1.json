@@ -1,0 +1,14 @@
+{
+  "sha256": "4c56d2565c00b0552ef1b8a218b253b0a4067d75533627e4e3e01c78d5669a88",
+  "count": 36,
+  "created": "2026-11-23",
+  "purpose": "development behavioral challenge, informed by previous validation errors; not independent blind test",
+  "rules": [
+    "Freeze cases and expected behavior before inference.",
+    "Score single-intent cases separately.",
+    "For ambiguous/OOS/multiple cases report missing action support, not forced single-label accuracy.",
+    "Do not select confidence thresholds from this suite and claim unbiased evaluation.",
+    "Compare clean/typo pairs.",
+    "Do not read held-out test."
+  ]
+}

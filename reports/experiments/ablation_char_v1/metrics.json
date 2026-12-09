@@ -1,0 +1,175 @@
+{
+  "scope": "validation; synthetic/augmented Bitext; eight in-scope intents",
+  "train_rows": 4656,
+  "validation_rows": 1002,
+  "accuracy": 0.9920159680638723,
+  "macro_f1": 0.9908700131905861,
+  "correct": 994,
+  "errors": 8,
+  "classification_report": {
+    "cancel_order": {
+      "precision": 1.0,
+      "recall": 0.96875,
+      "f1-score": 0.9841269841269841,
+      "support": 64.0
+    },
+    "change_shipping_address": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 144.0
+    },
+    "check_refund_policy": {
+      "precision": 1.0,
+      "recall": 0.9657534246575342,
+      "f1-score": 0.9825783972125436,
+      "support": 146.0
+    },
+    "contact_human_agent": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 146.0
+    },
+    "get_refund": {
+      "precision": 0.9926470588235294,
+      "recall": 0.9926470588235294,
+      "f1-score": 0.9926470588235294,
+      "support": 136.0
+    },
+    "payment_issue": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 149.0
+    },
+    "track_order": {
+      "precision": 0.9827586206896551,
+      "recall": 1.0,
+      "f1-score": 0.991304347826087,
+      "support": 114.0
+    },
+    "track_refund": {
+      "precision": 0.9537037037037037,
+      "recall": 1.0,
+      "f1-score": 0.976303317535545,
+      "support": 103.0
+    },
+    "accuracy": 0.9920159680638723,
+    "macro avg": {
+      "precision": 0.991138672902111,
+      "recall": 0.990893810435133,
+      "f1-score": 0.9908700131905861,
+      "support": 1002.0
+    },
+    "weighted avg": {
+      "precision": 0.9922814014372278,
+      "recall": 0.9920159680638723,
+      "f1-score": 0.9920244614126681,
+      "support": 1002.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      62,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      144,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      141,
+      0,
+      1,
+      0,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      146,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      135,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      149,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      114,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      103
+    ]
+  ],
+  "labels": [
+    "cancel_order",
+    "change_shipping_address",
+    "check_refund_policy",
+    "contact_human_agent",
+    "get_refund",
+    "payment_issue",
+    "track_order",
+    "track_refund"
+  ],
+  "train_seconds": 0.5640524999999998,
+  "batch_inference_seconds": 0.06162550000000033,
+  "single_request_warm_latency_ms": {
+    "n": 200,
+    "p50": 0.5279584999997589,
+    "p95": 0.9251955000001864
+  },
+  "features": 3702,
+  "iterations": [
+    25
+  ]
+}

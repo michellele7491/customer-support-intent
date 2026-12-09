@@ -1,0 +1,64 @@
+{"id": "probe-01-placeholder", "pair": "probe-01", "variant": "placeholder", "label": "cancel_order", "text": "I need to cancel order {{Order Number}} as soon as possible"}
+{"id": "probe-01-numeric", "pair": "probe-01", "variant": "numeric", "label": "cancel_order", "text": "I need to cancel order 48213 as soon as possible"}
+{"id": "probe-01-alphanumeric", "pair": "probe-01", "variant": "alphanumeric", "label": "cancel_order", "text": "I need to cancel order A-7731 as soon as possible"}
+{"id": "probe-01-hash_long", "pair": "probe-01", "variant": "hash_long", "label": "cancel_order", "text": "I need to cancel order #100245678 as soon as possible"}
+{"id": "probe-02-placeholder", "pair": "probe-02", "variant": "placeholder", "label": "cancel_order", "text": "please stop order {{Order Number}}, I do not want it anymore"}
+{"id": "probe-02-numeric", "pair": "probe-02", "variant": "numeric", "label": "cancel_order", "text": "please stop order 48213, I do not want it anymore"}
+{"id": "probe-02-alphanumeric", "pair": "probe-02", "variant": "alphanumeric", "label": "cancel_order", "text": "please stop order A-7731, I do not want it anymore"}
+{"id": "probe-02-hash_long", "pair": "probe-02", "variant": "hash_long", "label": "cancel_order", "text": "please stop order #100245678, I do not want it anymore"}
+{"id": "probe-03-placeholder", "pair": "probe-03", "variant": "placeholder", "label": "change_shipping_address", "text": "can you update the delivery address for order {{Order Number}}?"}
+{"id": "probe-03-numeric", "pair": "probe-03", "variant": "numeric", "label": "change_shipping_address", "text": "can you update the delivery address for order 48213?"}
+{"id": "probe-03-alphanumeric", "pair": "probe-03", "variant": "alphanumeric", "label": "change_shipping_address", "text": "can you update the delivery address for order A-7731?"}
+{"id": "probe-03-hash_long", "pair": "probe-03", "variant": "hash_long", "label": "change_shipping_address", "text": "can you update the delivery address for order #100245678?"}
+{"id": "probe-04-placeholder", "pair": "probe-04", "variant": "placeholder", "label": "change_shipping_address", "text": "I moved last week, please send order {{Order Number}} to my new address"}
+{"id": "probe-04-numeric", "pair": "probe-04", "variant": "numeric", "label": "change_shipping_address", "text": "I moved last week, please send order 48213 to my new address"}
+{"id": "probe-04-alphanumeric", "pair": "probe-04", "variant": "alphanumeric", "label": "change_shipping_address", "text": "I moved last week, please send order A-7731 to my new address"}
+{"id": "probe-04-hash_long", "pair": "probe-04", "variant": "hash_long", "label": "change_shipping_address", "text": "I moved last week, please send order #100245678 to my new address"}
+{"id": "probe-05-placeholder", "pair": "probe-05", "variant": "placeholder", "label": "track_order", "text": "where is my order {{Order Number}}?"}
+{"id": "probe-05-numeric", "pair": "probe-05", "variant": "numeric", "label": "track_order", "text": "where is my order 48213?"}
+{"id": "probe-05-alphanumeric", "pair": "probe-05", "variant": "alphanumeric", "label": "track_order", "text": "where is my order A-7731?"}
+{"id": "probe-05-hash_long", "pair": "probe-05", "variant": "hash_long", "label": "track_order", "text": "where is my order #100245678?"}
+{"id": "probe-06-placeholder", "pair": "probe-06", "variant": "placeholder", "label": "track_order", "text": "can you tell me when order {{Order Number}} will arrive"}
+{"id": "probe-06-numeric", "pair": "probe-06", "variant": "numeric", "label": "track_order", "text": "can you tell me when order 48213 will arrive"}
+{"id": "probe-06-alphanumeric", "pair": "probe-06", "variant": "alphanumeric", "label": "track_order", "text": "can you tell me when order A-7731 will arrive"}
+{"id": "probe-06-hash_long", "pair": "probe-06", "variant": "hash_long", "label": "track_order", "text": "can you tell me when order #100245678 will arrive"}
+{"id": "probe-07-placeholder", "pair": "probe-07", "variant": "placeholder", "label": "check_refund_policy", "text": "can I still get my money back for order {{Order Number}} after 30 days?"}
+{"id": "probe-07-numeric", "pair": "probe-07", "variant": "numeric", "label": "check_refund_policy", "text": "can I still get my money back for order 48213 after 30 days?"}
+{"id": "probe-07-alphanumeric", "pair": "probe-07", "variant": "alphanumeric", "label": "check_refund_policy", "text": "can I still get my money back for order A-7731 after 30 days?"}
+{"id": "probe-07-hash_long", "pair": "probe-07", "variant": "hash_long", "label": "check_refund_policy", "text": "can I still get my money back for order #100245678 after 30 days?"}
+{"id": "probe-08-placeholder", "pair": "probe-08", "variant": "placeholder", "label": "check_refund_policy", "text": "what are the refund rules for items like the ones in order {{Order Number}}"}
+{"id": "probe-08-numeric", "pair": "probe-08", "variant": "numeric", "label": "check_refund_policy", "text": "what are the refund rules for items like the ones in order 48213"}
+{"id": "probe-08-alphanumeric", "pair": "probe-08", "variant": "alphanumeric", "label": "check_refund_policy", "text": "what are the refund rules for items like the ones in order A-7731"}
+{"id": "probe-08-hash_long", "pair": "probe-08", "variant": "hash_long", "label": "check_refund_policy", "text": "what are the refund rules for items like the ones in order #100245678"}
+{"id": "probe-09-placeholder", "pair": "probe-09", "variant": "placeholder", "label": "get_refund", "text": "I want a refund for order {{Order Number}}, the item is broken"}
+{"id": "probe-09-numeric", "pair": "probe-09", "variant": "numeric", "label": "get_refund", "text": "I want a refund for order 48213, the item is broken"}
+{"id": "probe-09-alphanumeric", "pair": "probe-09", "variant": "alphanumeric", "label": "get_refund", "text": "I want a refund for order A-7731, the item is broken"}
+{"id": "probe-09-hash_long", "pair": "probe-09", "variant": "hash_long", "label": "get_refund", "text": "I want a refund for order #100245678, the item is broken"}
+{"id": "probe-10-placeholder", "pair": "probe-10", "variant": "placeholder", "label": "get_refund", "text": "please return my money for order {{Order Number}}"}
+{"id": "probe-10-numeric", "pair": "probe-10", "variant": "numeric", "label": "get_refund", "text": "please return my money for order 48213"}
+{"id": "probe-10-alphanumeric", "pair": "probe-10", "variant": "alphanumeric", "label": "get_refund", "text": "please return my money for order A-7731"}
+{"id": "probe-10-hash_long", "pair": "probe-10", "variant": "hash_long", "label": "get_refund", "text": "please return my money for order #100245678"}
+{"id": "probe-11-placeholder", "pair": "probe-11", "variant": "placeholder", "label": "track_refund", "text": "any update on the refund for order {{Order Number}}?"}
+{"id": "probe-11-numeric", "pair": "probe-11", "variant": "numeric", "label": "track_refund", "text": "any update on the refund for order 48213?"}
+{"id": "probe-11-alphanumeric", "pair": "probe-11", "variant": "alphanumeric", "label": "track_refund", "text": "any update on the refund for order A-7731?"}
+{"id": "probe-11-hash_long", "pair": "probe-11", "variant": "hash_long", "label": "track_refund", "text": "any update on the refund for order #100245678?"}
+{"id": "probe-12-placeholder", "pair": "probe-12", "variant": "placeholder", "label": "track_refund", "text": "when will I receive the refund you approved for order {{Order Number}}"}
+{"id": "probe-12-numeric", "pair": "probe-12", "variant": "numeric", "label": "track_refund", "text": "when will I receive the refund you approved for order 48213"}
+{"id": "probe-12-alphanumeric", "pair": "probe-12", "variant": "alphanumeric", "label": "track_refund", "text": "when will I receive the refund you approved for order A-7731"}
+{"id": "probe-12-hash_long", "pair": "probe-12", "variant": "hash_long", "label": "track_refund", "text": "when will I receive the refund you approved for order #100245678"}
+{"id": "probe-13-placeholder", "pair": "probe-13", "variant": "placeholder", "label": "payment_issue", "text": "my payment for order {{Order Number}} keeps getting declined"}
+{"id": "probe-13-numeric", "pair": "probe-13", "variant": "numeric", "label": "payment_issue", "text": "my payment for order 48213 keeps getting declined"}
+{"id": "probe-13-alphanumeric", "pair": "probe-13", "variant": "alphanumeric", "label": "payment_issue", "text": "my payment for order A-7731 keeps getting declined"}
+{"id": "probe-13-hash_long", "pair": "probe-13", "variant": "hash_long", "label": "payment_issue", "text": "my payment for order #100245678 keeps getting declined"}
+{"id": "probe-14-placeholder", "pair": "probe-14", "variant": "placeholder", "label": "payment_issue", "text": "I was charged twice for order {{Order Number}}"}
+{"id": "probe-14-numeric", "pair": "probe-14", "variant": "numeric", "label": "payment_issue", "text": "I was charged twice for order 48213"}
+{"id": "probe-14-alphanumeric", "pair": "probe-14", "variant": "alphanumeric", "label": "payment_issue", "text": "I was charged twice for order A-7731"}
+{"id": "probe-14-hash_long", "pair": "probe-14", "variant": "hash_long", "label": "payment_issue", "text": "I was charged twice for order #100245678"}
+{"id": "probe-15-placeholder", "pair": "probe-15", "variant": "placeholder", "label": "contact_human_agent", "text": "I want to speak with a real person about order {{Order Number}}"}
+{"id": "probe-15-numeric", "pair": "probe-15", "variant": "numeric", "label": "contact_human_agent", "text": "I want to speak with a real person about order 48213"}
+{"id": "probe-15-alphanumeric", "pair": "probe-15", "variant": "alphanumeric", "label": "contact_human_agent", "text": "I want to speak with a real person about order A-7731"}
+{"id": "probe-15-hash_long", "pair": "probe-15", "variant": "hash_long", "label": "contact_human_agent", "text": "I want to speak with a real person about order #100245678"}
+{"id": "probe-16-placeholder", "pair": "probe-16", "variant": "placeholder", "label": "contact_human_agent", "text": "connect me to a customer service agent regarding order {{Order Number}}"}
+{"id": "probe-16-numeric", "pair": "probe-16", "variant": "numeric", "label": "contact_human_agent", "text": "connect me to a customer service agent regarding order 48213"}
+{"id": "probe-16-alphanumeric", "pair": "probe-16", "variant": "alphanumeric", "label": "contact_human_agent", "text": "connect me to a customer service agent regarding order A-7731"}
+{"id": "probe-16-hash_long", "pair": "probe-16", "variant": "hash_long", "label": "contact_human_agent", "text": "connect me to a customer service agent regarding order #100245678"}

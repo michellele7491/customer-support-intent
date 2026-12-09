@@ -1,0 +1,204 @@
+{
+  "protocol": {
+    "sha256": "4c56d2565c00b0552ef1b8a218b253b0a4067d75533627e4e3e01c78d5669a88",
+    "count": 36,
+    "created": "2026-11-23",
+    "purpose": "development behavioral challenge, informed by previous validation errors; not independent blind test",
+    "rules": [
+      "Freeze cases and expected behavior before inference.",
+      "Score single-intent cases separately.",
+      "For ambiguous/OOS/multiple cases report missing action support, not forced single-label accuracy.",
+      "Do not select confidence thresholds from this suite and claim unbiased evaluation.",
+      "Compare clean/typo pairs.",
+      "Do not read held-out test."
+    ]
+  },
+  "models": {
+    "baseline_word_v1": {
+      "single_intent_correct": 13,
+      "single_intent_total": 24,
+      "slices": {
+        "ambiguous": {
+          "n": 4,
+          "correct": null,
+          "action_support": "not implemented",
+          "max_score": 0.46042696752014695
+        },
+        "multiple": {
+          "n": 4,
+          "correct": null,
+          "action_support": "not implemented",
+          "max_score": 0.804220814638743
+        },
+        "negation": {
+          "n": 8,
+          "correct": 5,
+          "action_support": "classification only",
+          "max_score": 0.8903537078376519
+        },
+        "out_of_scope": {
+          "n": 4,
+          "correct": null,
+          "action_support": "not implemented",
+          "max_score": 0.5886801481178633
+        },
+        "paraphrase": {
+          "n": 8,
+          "correct": 5,
+          "action_support": "classification only",
+          "max_score": 0.9538616756056193
+        },
+        "typo": {
+          "n": 8,
+          "correct": 3,
+          "action_support": "classification only",
+          "max_score": 0.5187972527882805
+        }
+      },
+      "pairs": [
+        {
+          "label": "cancel_order",
+          "clean_correct": true,
+          "typo_correct": false,
+          "prediction_unchanged": false
+        },
+        {
+          "label": "change_shipping_address",
+          "clean_correct": true,
+          "typo_correct": true,
+          "prediction_unchanged": true
+        },
+        {
+          "label": "check_refund_policy",
+          "clean_correct": true,
+          "typo_correct": false,
+          "prediction_unchanged": false
+        },
+        {
+          "label": "contact_human_agent",
+          "clean_correct": false,
+          "typo_correct": false,
+          "prediction_unchanged": true
+        },
+        {
+          "label": "get_refund",
+          "clean_correct": true,
+          "typo_correct": true,
+          "prediction_unchanged": true
+        },
+        {
+          "label": "payment_issue",
+          "clean_correct": false,
+          "typo_correct": false,
+          "prediction_unchanged": true
+        },
+        {
+          "label": "track_order",
+          "clean_correct": false,
+          "typo_correct": false,
+          "prediction_unchanged": true
+        },
+        {
+          "label": "track_refund",
+          "clean_correct": true,
+          "typo_correct": true,
+          "prediction_unchanged": true
+        }
+      ],
+      "model_sha256": "799f4212fdb079542f44f2c52a4bf9aa1af441b2aed3018050930fd0bec9714f"
+    },
+    "ablation_char_v1": {
+      "single_intent_correct": 14,
+      "single_intent_total": 24,
+      "slices": {
+        "ambiguous": {
+          "n": 4,
+          "correct": null,
+          "action_support": "not implemented",
+          "max_score": 0.6230072184096965
+        },
+        "multiple": {
+          "n": 4,
+          "correct": null,
+          "action_support": "not implemented",
+          "max_score": 0.8691554241247066
+        },
+        "negation": {
+          "n": 8,
+          "correct": 5,
+          "action_support": "classification only",
+          "max_score": 0.9191255657794939
+        },
+        "out_of_scope": {
+          "n": 4,
+          "correct": null,
+          "action_support": "not implemented",
+          "max_score": 0.2788175406885167
+        },
+        "paraphrase": {
+          "n": 8,
+          "correct": 5,
+          "action_support": "classification only",
+          "max_score": 0.8890788124709028
+        },
+        "typo": {
+          "n": 8,
+          "correct": 4,
+          "action_support": "classification only",
+          "max_score": 0.5615242350900818
+        }
+      },
+      "pairs": [
+        {
+          "label": "cancel_order",
+          "clean_correct": false,
+          "typo_correct": false,
+          "prediction_unchanged": false
+        },
+        {
+          "label": "change_shipping_address",
+          "clean_correct": true,
+          "typo_correct": true,
+          "prediction_unchanged": true
+        },
+        {
+          "label": "check_refund_policy",
+          "clean_correct": true,
+          "typo_correct": false,
+          "prediction_unchanged": false
+        },
+        {
+          "label": "contact_human_agent",
+          "clean_correct": true,
+          "typo_correct": true,
+          "prediction_unchanged": true
+        },
+        {
+          "label": "get_refund",
+          "clean_correct": true,
+          "typo_correct": true,
+          "prediction_unchanged": true
+        },
+        {
+          "label": "payment_issue",
+          "clean_correct": false,
+          "typo_correct": false,
+          "prediction_unchanged": false
+        },
+        {
+          "label": "track_order",
+          "clean_correct": false,
+          "typo_correct": false,
+          "prediction_unchanged": true
+        },
+        {
+          "label": "track_refund",
+          "clean_correct": true,
+          "typo_correct": true,
+          "prediction_unchanged": true
+        }
+      ],
+      "model_sha256": "7b6ad34f58e60491f47434bf2ce1aa6ad53034ee7c362dca92072c8a79371325"
+    }
+  }
+}

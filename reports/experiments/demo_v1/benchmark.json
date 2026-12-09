@@ -1,0 +1,240 @@
+{
+  "scope": "Sequential loopback HTTP; not external network latency or load test",
+  "warmup_requests": 5,
+  "measured_requests": 30,
+  "texts": [
+    "Where is my order?",
+    "Please help me request a refund.",
+    "I do not want to cancel my order. Where is it?"
+  ],
+  "p50_http_ms": 119.54527699998607,
+  "p95_http_ms_nearest_rank": 131.6087449999941,
+  "health": {
+    "status": "ready",
+    "model_version": "5c99c51267a6",
+    "device": "cpu"
+  },
+  "python": "3.13.18",
+  "invalid_input_statuses": [
+    422,
+    422,
+    422
+  ],
+  "measurements": [
+    {
+      "request": 0,
+      "http_ms": 106.369672000028,
+      "server_ms": 103.70839600000181,
+      "intent": "track_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 1,
+      "http_ms": 113.76579700004186,
+      "server_ms": 110.8839739999894,
+      "intent": "get_refund",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 2,
+      "http_ms": 126.66842399994493,
+      "server_ms": 124.01388300008875,
+      "intent": "cancel_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 3,
+      "http_ms": 105.63976100002037,
+      "server_ms": 102.73735299995224,
+      "intent": "track_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 4,
+      "http_ms": 108.06838899998183,
+      "server_ms": 105.3625509999847,
+      "intent": "get_refund",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 5,
+      "http_ms": 123.06114800003343,
+      "server_ms": 120.48309400006474,
+      "intent": "cancel_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 6,
+      "http_ms": 134.5829719999756,
+      "server_ms": 131.9574269999748,
+      "intent": "track_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 7,
+      "http_ms": 109.59530299999187,
+      "server_ms": 106.87440199990306,
+      "intent": "get_refund",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 8,
+      "http_ms": 121.7537169999332,
+      "server_ms": 119.13592000007611,
+      "intent": "cancel_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 9,
+      "http_ms": 101.9607169999972,
+      "server_ms": 99.4685110000546,
+      "intent": "track_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 10,
+      "http_ms": 109.37251699999706,
+      "server_ms": 106.69626599997173,
+      "intent": "get_refund",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 11,
+      "http_ms": 121.77242500001739,
+      "server_ms": 119.06614600002285,
+      "intent": "cancel_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 12,
+      "http_ms": 104.83124500001395,
+      "server_ms": 102.0172129999537,
+      "intent": "track_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 13,
+      "http_ms": 106.09265499999765,
+      "server_ms": 103.56988500006992,
+      "intent": "get_refund",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 14,
+      "http_ms": 123.13432400003421,
+      "server_ms": 120.52494299996397,
+      "intent": "cancel_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 15,
+      "http_ms": 113.73754800001734,
+      "server_ms": 111.03938700000526,
+      "intent": "track_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 16,
+      "http_ms": 131.6087449999941,
+      "server_ms": 128.59656700004507,
+      "intent": "get_refund",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 17,
+      "http_ms": 122.47863300001427,
+      "server_ms": 119.78684799998973,
+      "intent": "cancel_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 18,
+      "http_ms": 129.0947159999405,
+      "server_ms": 123.45479000009618,
+      "intent": "track_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 19,
+      "http_ms": 122.33195599992541,
+      "server_ms": 119.80843200001345,
+      "intent": "get_refund",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 20,
+      "http_ms": 130.84687299999587,
+      "server_ms": 124.02612599998974,
+      "intent": "cancel_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 21,
+      "http_ms": 103.22994800003471,
+      "server_ms": 100.67698900002142,
+      "intent": "track_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 22,
+      "http_ms": 105.36621899996135,
+      "server_ms": 102.7320090000785,
+      "intent": "get_refund",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 23,
+      "http_ms": 122.47424999998202,
+      "server_ms": 119.6257379999679,
+      "intent": "cancel_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 24,
+      "http_ms": 123.15685799990206,
+      "server_ms": 119.80648000007932,
+      "intent": "track_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 25,
+      "http_ms": 117.95445699999618,
+      "server_ms": 115.04032999994251,
+      "intent": "get_refund",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 26,
+      "http_ms": 121.13609699997596,
+      "server_ms": 118.50529299999835,
+      "intent": "cancel_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 27,
+      "http_ms": 105.54049200004556,
+      "server_ms": 102.74335899998732,
+      "intent": "track_order",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 28,
+      "http_ms": 105.74103800001922,
+      "server_ms": 103.21595999994315,
+      "intent": "get_refund",
+      "model_version": "5c99c51267a6"
+    },
+    {
+      "request": 29,
+      "http_ms": 123.1140370000503,
+      "server_ms": 120.61264900000879,
+      "intent": "cancel_order",
+      "model_version": "5c99c51267a6"
+    }
+  ],
+  "source_hashes": {
+    "app/main.py": "1667321152e914c440302b401f8cab8c039bbd63918b4ef4aded0b4a7da8b014",
+    "app/static/index.html": "1c74e932411cf918d4924868282584ea5fddf1b81ff2ea73507151b9ad58c9d1",
+    "configs/test_final_v1.json": "744c00de305903e193874c35c75ff9a4094bfd674b6635ae6fdad657fb14f076"
+  }
+}

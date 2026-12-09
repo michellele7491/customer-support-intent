@@ -1,0 +1,8 @@
+{
+  "count": 40,
+  "sha256": "a25049eee5a37229c4f0c5831e83ec1c800b53b7de68f9e0495612f18966a112",
+  "status": "AI draft; exploratory only; human review pending",
+  "test_accessed": false,
+  "known_behavior_suite": "development diagnostics, no longer independent evidence after augmentation",
+  "weighting": "each new example once; no oversampling"
+}

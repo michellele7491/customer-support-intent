@@ -1,0 +1,165 @@
+{
+  "run": "bert_base_aug_v2",
+  "n": 1001,
+  "correct": 999,
+  "accuracy": 0.998001998001998,
+  "macro_f1": 0.9969406803097345,
+  "label_order": [
+    "cancel_order",
+    "change_shipping_address",
+    "check_refund_policy",
+    "contact_human_agent",
+    "get_refund",
+    "payment_issue",
+    "track_order",
+    "track_refund"
+  ],
+  "classification_report": {
+    "cancel_order": {
+      "precision": 0.9692307692307692,
+      "recall": 1.0,
+      "f1-score": 0.984375,
+      "support": 63.0
+    },
+    "change_shipping_address": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 144.0
+    },
+    "check_refund_policy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 146.0
+    },
+    "contact_human_agent": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 146.0
+    },
+    "get_refund": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 136.0
+    },
+    "payment_issue": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 149.0
+    },
+    "track_order": {
+      "precision": 1.0,
+      "recall": 0.9824561403508771,
+      "f1-score": 0.9911504424778761,
+      "support": 114.0
+    },
+    "track_refund": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 103.0
+    },
+    "accuracy": 0.998001998001998,
+    "macro avg": {
+      "precision": 0.9961538461538462,
+      "recall": 0.9978070175438596,
+      "f1-score": 0.9969406803097345,
+      "support": 1001.0
+    },
+    "weighted avg": {
+      "precision": 0.9980634749865519,
+      "recall": 0.998001998001998,
+      "f1-score": 0.9980087666758021,
+      "support": 1001.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      63,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      144,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      146,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      146,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      136,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      149,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      112,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      103
+    ]
+  ],
+  "truncated_n": 0,
+  "batch_evaluation_seconds": 64.89283333699996,
+  "scope": "Eight-intent Bitext grouped held-out split; not independent real-customer data or end-to-end action evaluation."
+}

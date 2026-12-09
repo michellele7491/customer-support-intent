@@ -1,0 +1,29 @@
+{
+  "run_id": "calibration_v1",
+  "source_run": "bert_base_aug_v2",
+  "model_sha256": "5c99c51267a6e42fb5e20997811949b068a911cd43e2f6c99faf33d9f9e9cc6d",
+  "max_length": 96,
+  "batch_size": 32,
+  "calibration": {
+    "method": "temperature scaling, one scalar T fitted by minimising negative log-likelihood",
+    "fit_set": "validation",
+    "temperature_search": {"min": 0.05, "max": 20.0, "grid_points": 400},
+    "ece_bins": 15,
+    "report_sets": ["validation", "challenge_v1_single"]
+  },
+  "out_of_scope": {
+    "in_scope": "challenge_v1 single-intent rows (48)",
+    "out_of_scope": "challenge_v1 ambiguous + out_of_scope rows (22)",
+    "multiple_intents": "reported separately (10)",
+    "score": "maximum softmax probability, before and after temperature scaling",
+    "thresholds_reported": [0.5, 0.7, 0.9],
+    "threshold_policy": "descriptive only; no threshold is selected on challenge_v1"
+  },
+  "placeholder_probe": {
+    "file": "data/probes/placeholder_v1.jsonl",
+    "reference_variant": "placeholder",
+    "variants": ["placeholder", "numeric", "alphanumeric", "hash_long"]
+  },
+  "test_accessed": false,
+  "note": "Decided before running: temperature is fitted on validation only; challenge_v1 and the probe are evaluation only; the held-out test split is not read. The probe sentences and labels were written before inference."
+}

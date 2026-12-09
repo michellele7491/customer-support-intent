@@ -1,0 +1,10 @@
+{
+  "run": "bert_base_aug_v2",
+  "model_sha256": "5c99c51267a6e42fb5e20997811949b068a911cd43e2f6c99faf33d9f9e9cc6d",
+  "test_sha256": "335bc7cea8d3d0e5c9845f98b7a589a206f65fa4d50db425ba9307aba25a848b",
+  "expected_n": 1001,
+  "max_length": 96,
+  "batch_size": 8,
+  "decision": "Selected using validation and challenge_v1 before held-out test inference. No threshold tuning or model selection on test.",
+  "scope": "Eight-intent Bitext grouped held-out split; not independent real-customer data or end-to-end action evaluation."
+}

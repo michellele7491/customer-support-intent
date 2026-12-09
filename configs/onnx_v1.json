@@ -1,0 +1,27 @@
+{
+  "run_id": "onnx_v1",
+  "source_run": "bert_base_aug_v2",
+  "model_sha256": "5c99c51267a6e42fb5e20997811949b068a911cd43e2f6c99faf33d9f9e9cc6d",
+  "opset": 17,
+  "max_length": 96,
+  "parity_batch_size": 32,
+  "cpu_threads": 2,
+  "benchmark": {
+    "texts": [
+      "Where is my order?",
+      "Please help me request a refund.",
+      "I do not want to cancel my order. Where is it?"
+    ],
+    "warmup_requests": 5,
+    "measured_requests": 30
+  },
+  "acceptance": {
+    "onnx_fp32_max_abs_logit_diff": 0.001,
+    "onnx_fp32_min_argmax_agreement": 1.0,
+    "onnx_int8_min_argmax_agreement": 0.99,
+    "onnx_int8_max_validation_macro_f1_drop": 0.005
+  },
+  "parity_sets": ["validation", "challenge_v1"],
+  "test_accessed": false,
+  "note": "Acceptance criteria fixed before export. Parity uses validation and challenge_v1; the held-out test split is not read."
+}

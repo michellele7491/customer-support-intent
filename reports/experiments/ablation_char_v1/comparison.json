@@ -1,0 +1,13 @@
+{
+  "scope": "paired validation only",
+  "counts": {
+    "both_correct": 986,
+    "fixed": 8,
+    "regressed": 2,
+    "both_wrong": 6
+  },
+  "accuracy_delta_pp": 0.5988023952095856,
+  "macro_f1_delta_pp": 0.8050056259360394,
+  "controls_verified": true,
+  "test_evaluated": false
+}

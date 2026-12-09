@@ -1,0 +1,13 @@
+{
+  "labels_file": "labels_accepted_v1.json",
+  "sha256": "395aa58ce827864a527b86fa376cf608e948042afd2abd4d0d7969d6581a31c9",
+  "candidate_sha256": "453fd5222f09ac952ef1f41bf75dbae6b12ae0f37b65f3cdfc11451da2199ee7",
+  "independent_human_review": false,
+  "counts": {
+    "reviewed": 80,
+    "pending": 0,
+    "uncertain": 0
+  },
+  "model_predictions_seen_before_acceptance": false,
+  "evaluation_scope": "Synthetic challenge set with delegated label approval; not independent real-world test"
+}

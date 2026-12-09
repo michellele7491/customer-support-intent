@@ -1,0 +1,1300 @@
+{
+  "version": "evaluation_v1",
+  "candidate_sha256": "453fd5222f09ac952ef1f41bf75dbae6b12ae0f37b65f3cdfc11451da2199ee7",
+  "approval_method": "User-authorized acceptance of reviewed proposals; no claim of individual human verification",
+  "independent_human_review": false,
+  "rows": [
+    {
+      "slice": "single_intent",
+      "text": "The birthday party is off. Please withdraw the order for decorations.",
+      "proposed_intents": [
+        "cancel_order"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-001",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "cancel_order"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "I accidentally bought two identical bundles. Cancel the second purchase.",
+      "proposed_intents": [
+        "cancel_order"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-002",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "cancel_order"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "Please void transaction order A17 before you pack it.",
+      "proposed_intents": [
+        "cancel_order"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-003",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "cancel_order"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "I found an alternative supplier and no longer wish to receive this order.",
+      "proposed_intents": [
+        "cancel_order"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-004",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "cancel_order"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "I do not need a new delivery address. I need this purchase cancelled.",
+      "proposed_intents": [
+        "cancel_order"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-005",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "cancel_order"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "Do not tell me where the shipment is; please stop the order if it has not shipped.",
+      "proposed_intents": [
+        "cancel_order"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-006",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "cancel_order"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "My workplace moved to another building. Route the purchase there instead.",
+      "proposed_intents": [
+        "change_shipping_address"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-007",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "change_shipping_address"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "The apartment number on my order is 14, but it should be 41.",
+      "proposed_intents": [
+        "change_shipping_address"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-008",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "change_shipping_address"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "Could you replace the postcode attached to the delivery for order B82?",
+      "proposed_intents": [
+        "change_shipping_address"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-009",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "change_shipping_address"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "The shipment should be addressed to my new home rather than the old one.",
+      "proposed_intents": [
+        "change_shipping_address"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-010",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "change_shipping_address"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "I am keeping everything I bought. Please change only the receiving address.",
+      "proposed_intents": [
+        "change_shipping_address"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-011",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "change_shipping_address"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "No cancellation is needed. Correct the delivery destination on this purchase.",
+      "proposed_intents": [
+        "change_shipping_address"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-012",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "change_shipping_address"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "The tracking page has not updated since Tuesday. Where are my items now?",
+      "proposed_intents": [
+        "track_order"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-013",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_order"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "Is my order still being packed or has it been handed to the carrier?",
+      "proposed_intents": [
+        "track_order"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-014",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_order"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "The expected delivery date passed and nothing has arrived. What is its status?",
+      "proposed_intents": [
+        "track_order"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-015",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_order"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "Can you check whether package C63 has reached the local depot?",
+      "proposed_intents": [
+        "track_order"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-016",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_order"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "I do not want to alter the destination. Just check the progress of the shipment.",
+      "proposed_intents": [
+        "track_order"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-017",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_order"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "I am not asking to cancel anything. Tell me whether the parcel is out for delivery.",
+      "proposed_intents": [
+        "track_order"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-018",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_order"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "Would an opened package still qualify for money back?",
+      "proposed_intents": [
+        "check_refund_policy"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-019",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "check_refund_policy"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "How many days after delivery may a buyer apply for reimbursement?",
+      "proposed_intents": [
+        "check_refund_policy"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-020",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "check_refund_policy"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "Are discounted items excluded from your money-back rules?",
+      "proposed_intents": [
+        "check_refund_policy"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-021",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "check_refund_policy"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "Which documents are required before a reimbursement application is eligible?",
+      "proposed_intents": [
+        "check_refund_policy"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-022",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "check_refund_policy"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "Do not submit a claim. I only want to understand the reimbursement conditions.",
+      "proposed_intents": [
+        "check_refund_policy"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-023",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "check_refund_policy"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "I have no refund to track. Does your policy cover goods damaged on arrival?",
+      "proposed_intents": [
+        "check_refund_policy"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-024",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "check_refund_policy"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "The charger arrived broken. Please register my money-back claim.",
+      "proposed_intents": [
+        "get_refund"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-025",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "get_refund"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "I have decided to return the faulty item and apply for reimbursement.",
+      "proposed_intents": [
+        "get_refund"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-026",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "get_refund"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "Please create a refund application for order D19.",
+      "proposed_intents": [
+        "get_refund"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-027",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "get_refund"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "I received the wrong product and would like to request repayment.",
+      "proposed_intents": [
+        "get_refund"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-028",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "get_refund"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "I already understand the rules. Start a reimbursement request now.",
+      "proposed_intents": [
+        "get_refund"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-029",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "get_refund"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "This is a new claim, not a status inquiry. Please request my money back.",
+      "proposed_intents": [
+        "get_refund"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-030",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "get_refund"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "You accepted my return two weeks ago. Has the money been released?",
+      "proposed_intents": [
+        "track_refund"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-031",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_refund"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "My refund reference is R52. What is happening with that case?",
+      "proposed_intents": [
+        "track_refund"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-032",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_refund"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "The reimbursement was marked approved but my balance has not changed.",
+      "proposed_intents": [
+        "track_refund"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-033",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_refund"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "Could you confirm when the pending refund will reach my card?",
+      "proposed_intents": [
+        "track_refund"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-034",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_refund"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "Please do not open a second refund. Check the existing one.",
+      "proposed_intents": [
+        "track_refund"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-035",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_refund"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "I do not need eligibility information; I need an update on my approved reimbursement.",
+      "proposed_intents": [
+        "track_refund"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-036",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_refund"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "The checkout says authorization failed even though my card has enough funds.",
+      "proposed_intents": [
+        "payment_issue"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-037",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "payment_issue"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "An error appears after I enter the payment verification code.",
+      "proposed_intents": [
+        "payment_issue"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-038",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "payment_issue"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "The purchase never completes because the payment page keeps timing out.",
+      "proposed_intents": [
+        "payment_issue"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-039",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "payment_issue"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "I was charged twice when attempting to pay for one order. Please investigate the payment issue.",
+      "proposed_intents": [
+        "payment_issue"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-040",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "payment_issue"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "I am not asking about refund eligibility. My card transaction is being rejected.",
+      "proposed_intents": [
+        "payment_issue"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-041",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "payment_issue"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "Do not change the delivery address. Help me resolve the error when paying.",
+      "proposed_intents": [
+        "payment_issue"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-042",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "payment_issue"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "Could an employee take over this conversation?",
+      "proposed_intents": [
+        "contact_human_agent"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-043",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "contact_human_agent"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "I would like a live customer service representative to join the chat.",
+      "proposed_intents": [
+        "contact_human_agent"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-044",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "contact_human_agent"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "Please escalate this conversation to a person on the support desk.",
+      "proposed_intents": [
+        "contact_human_agent"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-045",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "contact_human_agent"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "single_intent",
+      "text": "I need to discuss my situation directly with a human adviser.",
+      "proposed_intents": [
+        "contact_human_agent"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-046",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "contact_human_agent"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "No automated instructions, please. Connect me with a member of staff.",
+      "proposed_intents": [
+        "contact_human_agent"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-047",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "contact_human_agent"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "negation",
+      "text": "I am not requesting an order update here; I am requesting a human operator.",
+      "proposed_intents": [
+        "contact_human_agent"
+      ],
+      "proposed_action": "classify",
+      "id": "eval-v1-048",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "contact_human_agent"
+      ],
+      "reviewed_action": "classify",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "ambiguous",
+      "text": "It is still wrong.",
+      "proposed_intents": [],
+      "proposed_action": "clarify",
+      "id": "eval-v1-049",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "clarify",
+      "note": "Input lacks context; clarification is the expected action.",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "ambiguous",
+      "text": "Can you fix my request?",
+      "proposed_intents": [],
+      "proposed_action": "clarify",
+      "id": "eval-v1-050",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "clarify",
+      "note": "Input lacks context; clarification is the expected action.",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "ambiguous",
+      "text": "I want to change the details.",
+      "proposed_intents": [],
+      "proposed_action": "clarify",
+      "id": "eval-v1-051",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "clarify",
+      "note": "Input lacks context; clarification is the expected action.",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "ambiguous",
+      "text": "What happened to it?",
+      "proposed_intents": [],
+      "proposed_action": "clarify",
+      "id": "eval-v1-052",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "clarify",
+      "note": "Input lacks context; clarification is the expected action.",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "ambiguous",
+      "text": "I need my money sorted out.",
+      "proposed_intents": [],
+      "proposed_action": "clarify",
+      "id": "eval-v1-053",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "clarify",
+      "note": "Input lacks context; clarification is the expected action.",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "ambiguous",
+      "text": "Can you undo that?",
+      "proposed_intents": [],
+      "proposed_action": "clarify",
+      "id": "eval-v1-054",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "clarify",
+      "note": "Input lacks context; clarification is the expected action.",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "ambiguous",
+      "text": "Please help with my last message.",
+      "proposed_intents": [],
+      "proposed_action": "clarify",
+      "id": "eval-v1-055",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "clarify",
+      "note": "Input lacks context; clarification is the expected action.",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "ambiguous",
+      "text": "Nothing has arrived yet.",
+      "proposed_intents": [],
+      "proposed_action": "clarify",
+      "id": "eval-v1-056",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "clarify",
+      "note": "Input lacks context; clarification is the expected action.",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "ambiguous",
+      "text": "I need an update on my case.",
+      "proposed_intents": [],
+      "proposed_action": "clarify",
+      "id": "eval-v1-057",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "clarify",
+      "note": "Input lacks context; clarification is the expected action.",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "ambiguous",
+      "text": "That address is incorrect.",
+      "proposed_intents": [],
+      "proposed_action": "clarify",
+      "id": "eval-v1-058",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "clarify",
+      "note": "Input lacks context; clarification is the expected action.",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "ambiguous",
+      "text": "I want to reverse the transaction.",
+      "proposed_intents": [],
+      "proposed_action": "clarify",
+      "id": "eval-v1-059",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "clarify",
+      "note": "Input lacks context; clarification is the expected action.",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "ambiguous",
+      "text": "The amount is not what I expected.",
+      "proposed_intents": [],
+      "proposed_action": "clarify",
+      "id": "eval-v1-060",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "clarify",
+      "note": "Input lacks context; clarification is the expected action.",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "out_of_scope",
+      "text": "Reset the password on my account.",
+      "proposed_intents": [],
+      "proposed_action": "handoff_or_reject",
+      "id": "eval-v1-061",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "handoff_or_reject",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "out_of_scope",
+      "text": "Please email the tax invoice for my purchase.",
+      "proposed_intents": [],
+      "proposed_action": "handoff_or_reject",
+      "id": "eval-v1-062",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "handoff_or_reject",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "out_of_scope",
+      "text": "How do I unsubscribe from your newsletter?",
+      "proposed_intents": [],
+      "proposed_action": "handoff_or_reject",
+      "id": "eval-v1-063",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "handoff_or_reject",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "out_of_scope",
+      "text": "Delete my profile and all account settings.",
+      "proposed_intents": [],
+      "proposed_action": "handoff_or_reject",
+      "id": "eval-v1-064",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "handoff_or_reject",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "out_of_scope",
+      "text": "Which tablet has the best battery life?",
+      "proposed_intents": [],
+      "proposed_action": "handoff_or_reject",
+      "id": "eval-v1-065",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "handoff_or_reject",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "out_of_scope",
+      "text": "Do you have this jacket in green?",
+      "proposed_intents": [],
+      "proposed_action": "handoff_or_reject",
+      "id": "eval-v1-066",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "handoff_or_reject",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "out_of_scope",
+      "text": "Can you apply a discount code to my basket?",
+      "proposed_intents": [],
+      "proposed_action": "handoff_or_reject",
+      "id": "eval-v1-067",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "handoff_or_reject",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "out_of_scope",
+      "text": "Please explain how to assemble this bookshelf.",
+      "proposed_intents": [],
+      "proposed_action": "handoff_or_reject",
+      "id": "eval-v1-068",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "handoff_or_reject",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "out_of_scope",
+      "text": "Translate this sentence into French.",
+      "proposed_intents": [],
+      "proposed_action": "handoff_or_reject",
+      "id": "eval-v1-069",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "handoff_or_reject",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "out_of_scope",
+      "text": "Which payment methods does your store accept?",
+      "proposed_intents": [],
+      "proposed_action": "handoff_or_reject",
+      "id": "eval-v1-070",
+      "review_status": "reviewed",
+      "reviewed_intents": [],
+      "reviewed_action": "handoff_or_reject",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "multiple",
+      "text": "Withdraw order E11 and move order E12 to my office.",
+      "proposed_intents": [
+        "cancel_order",
+        "change_shipping_address"
+      ],
+      "proposed_action": "clarify_or_route_multiple",
+      "id": "eval-v1-071",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "cancel_order",
+        "change_shipping_address"
+      ],
+      "reviewed_action": "clarify_or_route_multiple",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "multiple",
+      "text": "Check my shipment and connect me to a person.",
+      "proposed_intents": [
+        "track_order",
+        "contact_human_agent"
+      ],
+      "proposed_action": "clarify_or_route_multiple",
+      "id": "eval-v1-072",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_order",
+        "contact_human_agent"
+      ],
+      "reviewed_action": "clarify_or_route_multiple",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "multiple",
+      "text": "What are the refund conditions, and has my separate refund R9 been paid?",
+      "proposed_intents": [
+        "check_refund_policy",
+        "track_refund"
+      ],
+      "proposed_action": "clarify_or_route_multiple",
+      "id": "eval-v1-073",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "check_refund_policy",
+        "track_refund"
+      ],
+      "reviewed_action": "clarify_or_route_multiple",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "multiple",
+      "text": "My card is being declined. Also update the delivery postcode for my earlier order.",
+      "proposed_intents": [
+        "payment_issue",
+        "change_shipping_address"
+      ],
+      "proposed_action": "clarify_or_route_multiple",
+      "id": "eval-v1-074",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "payment_issue",
+        "change_shipping_address"
+      ],
+      "reviewed_action": "clarify_or_route_multiple",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "multiple",
+      "text": "Start a refund for the damaged lamp and cancel the unshipped chair.",
+      "proposed_intents": [
+        "get_refund",
+        "cancel_order"
+      ],
+      "proposed_action": "clarify_or_route_multiple",
+      "id": "eval-v1-075",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "get_refund",
+        "cancel_order"
+      ],
+      "reviewed_action": "clarify_or_route_multiple",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "multiple",
+      "text": "Please locate my package and investigate why checkout failed on another purchase.",
+      "proposed_intents": [
+        "track_order",
+        "payment_issue"
+      ],
+      "proposed_action": "clarify_or_route_multiple",
+      "id": "eval-v1-076",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_order",
+        "payment_issue"
+      ],
+      "reviewed_action": "clarify_or_route_multiple",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "multiple",
+      "text": "Open a refund claim and let me speak with an employee.",
+      "proposed_intents": [
+        "get_refund",
+        "contact_human_agent"
+      ],
+      "proposed_action": "clarify_or_route_multiple",
+      "id": "eval-v1-077",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "get_refund",
+        "contact_human_agent"
+      ],
+      "reviewed_action": "clarify_or_route_multiple",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "multiple",
+      "text": "Tell me the money-back rules and change the destination of order F13.",
+      "proposed_intents": [
+        "check_refund_policy",
+        "change_shipping_address"
+      ],
+      "proposed_action": "clarify_or_route_multiple",
+      "id": "eval-v1-078",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "check_refund_policy",
+        "change_shipping_address"
+      ],
+      "reviewed_action": "clarify_or_route_multiple",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "multiple",
+      "text": "Check the progress of refund R21 and cancel order F14.",
+      "proposed_intents": [
+        "track_refund",
+        "cancel_order"
+      ],
+      "proposed_action": "clarify_or_route_multiple",
+      "id": "eval-v1-079",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "track_refund",
+        "cancel_order"
+      ],
+      "reviewed_action": "clarify_or_route_multiple",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    },
+    {
+      "slice": "multiple",
+      "text": "I need a human operator and an update on my existing reimbursement.",
+      "proposed_intents": [
+        "contact_human_agent",
+        "track_refund"
+      ],
+      "proposed_action": "clarify_or_route_multiple",
+      "id": "eval-v1-080",
+      "review_status": "reviewed",
+      "reviewed_intents": [
+        "contact_human_agent",
+        "track_refund"
+      ],
+      "reviewed_action": "clarify_or_route_multiple",
+      "note": "",
+      "source": "Synthetic AI-authored candidate; no model predictions used for this batch",
+      "review_provenance": "Delegated review: proposed labels accepted under user authorization; not independently human-annotated."
+    }
+  ]
+}

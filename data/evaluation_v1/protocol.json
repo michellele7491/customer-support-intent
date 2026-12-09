@@ -1,0 +1,16 @@
+{
+  "version": "evaluation_v1",
+  "candidate_sha256": "453fd5222f09ac952ef1f41bf75dbae6b12ae0f37b65f3cdfc11451da2199ee7",
+  "count": 80,
+  "source": "AI-generated; informed by known error categories; not independently sampled real tickets",
+  "human_review_required": true,
+  "prediction_status": "not run",
+  "rules": [
+    "Freeze reviewed labels before inference.",
+    "Exclude pending/uncertain cases from scored denominators.",
+    "If text is edited, create a new candidate version before evaluation.",
+    "Do not tune on this set and then report it as untouched test.",
+    "Report single-label accuracy separately from clarify/reject/multiple behavior.",
+    "No exact overlaps found with development sets; semantic independence is not established."
+  ]
+}

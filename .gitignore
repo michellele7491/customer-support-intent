@@ -1,0 +1,49 @@
+# Môi trường
+__pycache__/
+.venv/
+.env
+.DS_Store
+
+# Dữ liệu: tải và dựng lại bằng script
+data/raw/*
+!data/raw/source.json
+!data/raw/README.md
+data/processed/*
+!data/processed/split_hashes.json
+
+# Trọng số và checkpoint
+artifacts/
+*.zip
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Dự đoán từng câu chứa văn bản Bitext; chỉ giữ metrics và tổng hợp lỗi
+reports/experiments/*/*predictions.jsonl
+# Ngoại lệ: dự đoán trên câu probe tự viết, không chứa văn bản Bitext
+!reports/experiments/calibration_v1/probe_predictions.jsonl
+reports/experiments/*/errors.json
+reports/experiments/*/errors.jsonl
+reports/experiments/*/paired_errors.json
+reports/label_review_sample.json
+
+# Bản sao mã nguồn đã chạy (đã ghi hash trong run, mã gốc nằm ở scripts/ và app/)
+reports/experiments/*/*.py
+reports/experiments/*/*.py.txt
+reports/experiments/demo_v1/app/
+reports/experiments/demo_v1/configs/
+reports/experiments/challenge_v1/labels_accepted_v1.json
+reports/experiments/challenge_v1/accepted_manifest_v1.json
+reports/experiments/*/review_checks.json
+reports/archive/
+
+# Báo lỗi help desk (chứa nội dung tin nhắn)
+feedback*.jsonl
+
+# Ghi chú làm việc, không phát hành
+outputs/
+STATUS.md
+
+# Bản sao lưu cục bộ của slide
+docs/*.before-*.html

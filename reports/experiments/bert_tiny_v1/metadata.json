@@ -1,0 +1,40 @@
+{
+  "source": {
+    "repo": "google/bert_uncased_L-2_H-128_A-2",
+    "revision": "30b0a37ccaaa32f332884b96992754e246e48c5f",
+    "files": {
+      "config.json": "508e1f01aae55d73355cbdd82609be2f43ba5a0d3428837adbe56cf8391f8b39",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "model.safetensors": "7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414",
+      "README.md": "d13a54d652a2a54fbbc50e063b465fb273295870867821e1b06baba1d49d68a9"
+    }
+  },
+  "config": {
+    "seed": 20261123,
+    "epochs": 5,
+    "batch_size": 32,
+    "max_length": 96,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.01,
+    "cpu_threads": 2,
+    "checkpoint_selection": "validation macro-F1, earliest tie",
+    "device": "cpu"
+  },
+  "split_hashes": {
+    "train.jsonl": "b4a931fe5e60cc6d9442c27b780ba193a68cae2a6d57f787b540693f863201fc",
+    "validation.jsonl": "d1ca85513f13147f89841661b2e3da030144bbb9dc36b7a8719495bee353b21b"
+  },
+  "torch": "2.8.0",
+  "transformers": "4.57.6",
+  "platform": "macOS-14.1.2-arm64-arm-64bit",
+  "code_sha256": "a12b500e8a971370d1a4871d2dd5f3f1fc6f3d2da45ed040bfbab990870b3d48",
+  "artifact_hashes": {
+    "model.safetensors": "6cf252ea6119c760354d58209052f1360a89cdc2a4a3298b2752dc13aac6d801",
+    "tokenizer_config.json": "e711904cac23112776b678356ccf702cf934babaa01125f698ac43bf9ad38e73",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "config.json": "360dc28de7ea68b3de9cc848e2940db067d672e65c5324521a9633baff19b019",
+    "tokenizer.json": "1856c502772b55bb5c454079dbc67eeed25f88f6f13a8ee3368c6166cee07dc0",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "behavior_sha256": "4c56d2565c00b0552ef1b8a218b253b0a4067d75533627e4e3e01c78d5669a88"
+}

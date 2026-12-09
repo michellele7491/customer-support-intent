@@ -1,0 +1,11 @@
+{
+  "seed": 20261123,
+  "epochs": 5,
+  "batch_size": 32,
+  "max_length": 96,
+  "learning_rate": 5e-05,
+  "weight_decay": 0.01,
+  "cpu_threads": 2,
+  "checkpoint_selection": "validation macro-F1, earliest tie",
+  "device": "cpu"
+}

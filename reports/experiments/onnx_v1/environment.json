@@ -1,0 +1,12 @@
+{
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "transformers": "4.57.6",
+  "onnx": "1.23.2",
+  "onnxruntime": "1.32.0",
+  "processor": "x86_64",
+  "machine": "x86_64",
+  "cpu_threads": 2,
+  "opset": 17,
+  "exporter": "torchscript"
+}

@@ -1,0 +1,530 @@
+[
+  {
+    "id": "eval-v1-001",
+    "text": "The birthday party is off. Please withdraw the order for decorations.",
+    "expected": [
+      "cancel_order"
+    ],
+    "control": "cancel_order",
+    "augmentation": "cancel_order",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-002",
+    "text": "I accidentally bought two identical bundles. Cancel the second purchase.",
+    "expected": [
+      "cancel_order"
+    ],
+    "control": "cancel_order",
+    "augmentation": "cancel_order",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-003",
+    "text": "Please void transaction order A17 before you pack it.",
+    "expected": [
+      "cancel_order"
+    ],
+    "control": "cancel_order",
+    "augmentation": "cancel_order",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-004",
+    "text": "I found an alternative supplier and no longer wish to receive this order.",
+    "expected": [
+      "cancel_order"
+    ],
+    "control": "cancel_order",
+    "augmentation": "cancel_order",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-005",
+    "text": "I do not need a new delivery address. I need this purchase cancelled.",
+    "expected": [
+      "cancel_order"
+    ],
+    "control": "change_shipping_address",
+    "augmentation": "change_shipping_address",
+    "control_correct": false,
+    "augmentation_correct": false
+  },
+  {
+    "id": "eval-v1-006",
+    "text": "Do not tell me where the shipment is; please stop the order if it has not shipped.",
+    "expected": [
+      "cancel_order"
+    ],
+    "control": "cancel_order",
+    "augmentation": "cancel_order",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-007",
+    "text": "My workplace moved to another building. Route the purchase there instead.",
+    "expected": [
+      "change_shipping_address"
+    ],
+    "control": "change_shipping_address",
+    "augmentation": "change_shipping_address",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-008",
+    "text": "The apartment number on my order is 14, but it should be 41.",
+    "expected": [
+      "change_shipping_address"
+    ],
+    "control": "change_shipping_address",
+    "augmentation": "change_shipping_address",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-009",
+    "text": "Could you replace the postcode attached to the delivery for order B82?",
+    "expected": [
+      "change_shipping_address"
+    ],
+    "control": "change_shipping_address",
+    "augmentation": "change_shipping_address",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-010",
+    "text": "The shipment should be addressed to my new home rather than the old one.",
+    "expected": [
+      "change_shipping_address"
+    ],
+    "control": "change_shipping_address",
+    "augmentation": "change_shipping_address",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-011",
+    "text": "I am keeping everything I bought. Please change only the receiving address.",
+    "expected": [
+      "change_shipping_address"
+    ],
+    "control": "change_shipping_address",
+    "augmentation": "change_shipping_address",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-012",
+    "text": "No cancellation is needed. Correct the delivery destination on this purchase.",
+    "expected": [
+      "change_shipping_address"
+    ],
+    "control": "change_shipping_address",
+    "augmentation": "change_shipping_address",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-013",
+    "text": "The tracking page has not updated since Tuesday. Where are my items now?",
+    "expected": [
+      "track_order"
+    ],
+    "control": "track_refund",
+    "augmentation": "change_shipping_address",
+    "control_correct": false,
+    "augmentation_correct": false
+  },
+  {
+    "id": "eval-v1-014",
+    "text": "Is my order still being packed or has it been handed to the carrier?",
+    "expected": [
+      "track_order"
+    ],
+    "control": "change_shipping_address",
+    "augmentation": "track_order",
+    "control_correct": false,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-015",
+    "text": "The expected delivery date passed and nothing has arrived. What is its status?",
+    "expected": [
+      "track_order"
+    ],
+    "control": "track_refund",
+    "augmentation": "track_order",
+    "control_correct": false,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-016",
+    "text": "Can you check whether package C63 has reached the local depot?",
+    "expected": [
+      "track_order"
+    ],
+    "control": "track_refund",
+    "augmentation": "track_order",
+    "control_correct": false,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-017",
+    "text": "I do not want to alter the destination. Just check the progress of the shipment.",
+    "expected": [
+      "track_order"
+    ],
+    "control": "track_refund",
+    "augmentation": "track_order",
+    "control_correct": false,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-018",
+    "text": "I am not asking to cancel anything. Tell me whether the parcel is out for delivery.",
+    "expected": [
+      "track_order"
+    ],
+    "control": "cancel_order",
+    "augmentation": "cancel_order",
+    "control_correct": false,
+    "augmentation_correct": false
+  },
+  {
+    "id": "eval-v1-019",
+    "text": "Would an opened package still qualify for money back?",
+    "expected": [
+      "check_refund_policy"
+    ],
+    "control": "check_refund_policy",
+    "augmentation": "get_refund",
+    "control_correct": true,
+    "augmentation_correct": false
+  },
+  {
+    "id": "eval-v1-020",
+    "text": "How many days after delivery may a buyer apply for reimbursement?",
+    "expected": [
+      "check_refund_policy"
+    ],
+    "control": "check_refund_policy",
+    "augmentation": "check_refund_policy",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-021",
+    "text": "Are discounted items excluded from your money-back rules?",
+    "expected": [
+      "check_refund_policy"
+    ],
+    "control": "check_refund_policy",
+    "augmentation": "check_refund_policy",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-022",
+    "text": "Which documents are required before a reimbursement application is eligible?",
+    "expected": [
+      "check_refund_policy"
+    ],
+    "control": "check_refund_policy",
+    "augmentation": "check_refund_policy",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-023",
+    "text": "Do not submit a claim. I only want to understand the reimbursement conditions.",
+    "expected": [
+      "check_refund_policy"
+    ],
+    "control": "check_refund_policy",
+    "augmentation": "check_refund_policy",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-024",
+    "text": "I have no refund to track. Does your policy cover goods damaged on arrival?",
+    "expected": [
+      "check_refund_policy"
+    ],
+    "control": "check_refund_policy",
+    "augmentation": "payment_issue",
+    "control_correct": true,
+    "augmentation_correct": false
+  },
+  {
+    "id": "eval-v1-025",
+    "text": "The charger arrived broken. Please register my money-back claim.",
+    "expected": [
+      "get_refund"
+    ],
+    "control": "payment_issue",
+    "augmentation": "get_refund",
+    "control_correct": false,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-026",
+    "text": "I have decided to return the faulty item and apply for reimbursement.",
+    "expected": [
+      "get_refund"
+    ],
+    "control": "get_refund",
+    "augmentation": "get_refund",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-027",
+    "text": "Please create a refund application for order D19.",
+    "expected": [
+      "get_refund"
+    ],
+    "control": "track_refund",
+    "augmentation": "check_refund_policy",
+    "control_correct": false,
+    "augmentation_correct": false
+  },
+  {
+    "id": "eval-v1-028",
+    "text": "I received the wrong product and would like to request repayment.",
+    "expected": [
+      "get_refund"
+    ],
+    "control": "get_refund",
+    "augmentation": "get_refund",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-029",
+    "text": "I already understand the rules. Start a reimbursement request now.",
+    "expected": [
+      "get_refund"
+    ],
+    "control": "check_refund_policy",
+    "augmentation": "check_refund_policy",
+    "control_correct": false,
+    "augmentation_correct": false
+  },
+  {
+    "id": "eval-v1-030",
+    "text": "This is a new claim, not a status inquiry. Please request my money back.",
+    "expected": [
+      "get_refund"
+    ],
+    "control": "get_refund",
+    "augmentation": "get_refund",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-031",
+    "text": "You accepted my return two weeks ago. Has the money been released?",
+    "expected": [
+      "track_refund"
+    ],
+    "control": "track_refund",
+    "augmentation": "track_refund",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-032",
+    "text": "My refund reference is R52. What is happening with that case?",
+    "expected": [
+      "track_refund"
+    ],
+    "control": "check_refund_policy",
+    "augmentation": "track_refund",
+    "control_correct": false,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-033",
+    "text": "The reimbursement was marked approved but my balance has not changed.",
+    "expected": [
+      "track_refund"
+    ],
+    "control": "track_refund",
+    "augmentation": "track_refund",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-034",
+    "text": "Could you confirm when the pending refund will reach my card?",
+    "expected": [
+      "track_refund"
+    ],
+    "control": "track_refund",
+    "augmentation": "track_refund",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-035",
+    "text": "Please do not open a second refund. Check the existing one.",
+    "expected": [
+      "track_refund"
+    ],
+    "control": "track_refund",
+    "augmentation": "track_refund",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-036",
+    "text": "I do not need eligibility information; I need an update on my approved reimbursement.",
+    "expected": [
+      "track_refund"
+    ],
+    "control": "track_refund",
+    "augmentation": "track_refund",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-037",
+    "text": "The checkout says authorization failed even though my card has enough funds.",
+    "expected": [
+      "payment_issue"
+    ],
+    "control": "payment_issue",
+    "augmentation": "payment_issue",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-038",
+    "text": "An error appears after I enter the payment verification code.",
+    "expected": [
+      "payment_issue"
+    ],
+    "control": "payment_issue",
+    "augmentation": "payment_issue",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-039",
+    "text": "The purchase never completes because the payment page keeps timing out.",
+    "expected": [
+      "payment_issue"
+    ],
+    "control": "payment_issue",
+    "augmentation": "payment_issue",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-040",
+    "text": "I was charged twice when attempting to pay for one order. Please investigate the payment issue.",
+    "expected": [
+      "payment_issue"
+    ],
+    "control": "payment_issue",
+    "augmentation": "payment_issue",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-041",
+    "text": "I am not asking about refund eligibility. My card transaction is being rejected.",
+    "expected": [
+      "payment_issue"
+    ],
+    "control": "payment_issue",
+    "augmentation": "payment_issue",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-042",
+    "text": "Do not change the delivery address. Help me resolve the error when paying.",
+    "expected": [
+      "payment_issue"
+    ],
+    "control": "change_shipping_address",
+    "augmentation": "change_shipping_address",
+    "control_correct": false,
+    "augmentation_correct": false
+  },
+  {
+    "id": "eval-v1-043",
+    "text": "Could an employee take over this conversation?",
+    "expected": [
+      "contact_human_agent"
+    ],
+    "control": "contact_human_agent",
+    "augmentation": "contact_human_agent",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-044",
+    "text": "I would like a live customer service representative to join the chat.",
+    "expected": [
+      "contact_human_agent"
+    ],
+    "control": "contact_human_agent",
+    "augmentation": "contact_human_agent",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-045",
+    "text": "Please escalate this conversation to a person on the support desk.",
+    "expected": [
+      "contact_human_agent"
+    ],
+    "control": "contact_human_agent",
+    "augmentation": "contact_human_agent",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-046",
+    "text": "I need to discuss my situation directly with a human adviser.",
+    "expected": [
+      "contact_human_agent"
+    ],
+    "control": "contact_human_agent",
+    "augmentation": "contact_human_agent",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-047",
+    "text": "No automated instructions, please. Connect me with a member of staff.",
+    "expected": [
+      "contact_human_agent"
+    ],
+    "control": "contact_human_agent",
+    "augmentation": "contact_human_agent",
+    "control_correct": true,
+    "augmentation_correct": true
+  },
+  {
+    "id": "eval-v1-048",
+    "text": "I am not requesting an order update here; I am requesting a human operator.",
+    "expected": [
+      "contact_human_agent"
+    ],
+    "control": "contact_human_agent",
+    "augmentation": "contact_human_agent",
+    "control_correct": true,
+    "augmentation_correct": true
+  }
+]

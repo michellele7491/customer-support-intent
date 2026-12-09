@@ -1,0 +1,22 @@
+{
+  "protocol": {
+    "run": "bert_base_aug_v2",
+    "model_sha256": "5c99c51267a6e42fb5e20997811949b068a911cd43e2f6c99faf33d9f9e9cc6d",
+    "test_sha256": "335bc7cea8d3d0e5c9845f98b7a589a206f65fa4d50db425ba9307aba25a848b",
+    "expected_n": 1001,
+    "max_length": 96,
+    "batch_size": 8,
+    "decision": "Selected using validation and challenge_v1 before held-out test inference. No threshold tuning or model selection on test.",
+    "scope": "Eight-intent Bitext grouped held-out split; not independent real-customer data or end-to-end action evaluation."
+  },
+  "script_sha256": "17b21acc6bae17904822756aa03b72ff6bedcfd1023fdba758b61e128a32c077",
+  "artifact_hashes": {
+    "config.json": "797c8f01a5c04d0f3480feaf2e910180191cb985a4e936533782bd8f83744985",
+    "model.safetensors": "5c99c51267a6e42fb5e20997811949b068a911cd43e2f6c99faf33d9f9e9cc6d",
+    "tokenizer_config.json": "1f92c93d2e31974acffab86d48e80a9357acb18c68346c5472ef1d12c72d5d77",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "tokenizer.json": "d542861653d0d204783c94395fdf32eef9e800d5fa565a2892c3f1375aa835e9",
+    "training_args.bin": "fb4309f4ef256c602a35c0aba76764ed05376ade6f66d8a0385865c1bce77ea7"
+  }
+}

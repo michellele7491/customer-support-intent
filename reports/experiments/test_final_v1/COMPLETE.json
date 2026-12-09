@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "files": {
+    "spec.json": "acb4f8739978309b5831e706b6e66ce00b6aa4dc7800fe9b479ab2b6d4077e2f",
+    "metrics.json": "52e63f62f35b6d1ecc4b388d6e3838a2265c8d03f3462a79e05cdd016510bd50",
+    "predictions.jsonl": "5000180eb24f8dc68741410458dd99665d2d89004a85b4f599c8f59890109434",
+    "errors.jsonl": "3998216db3e865d6e60599c896310dfd97769739ad8e6a55bdb03ec5ec4ab21c",
+    "environment.json": "6ea309707db8e3aa6afb7d21f9a1db72238f6f03b24ecef777a411742a96b8b4",
+    "evaluate_test.py": "17b21acc6bae17904822756aa03b72ff6bedcfd1023fdba758b61e128a32c077"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "gpu": "Tesla T4",
+  "vram_gib": 14.56317138671875,
+  "truncated_samples": {
+    "train": 0,
+    "validation": 0
+  },
+  "labels": [
+    "cancel_order",
+    "change_shipping_address",
+    "check_refund_policy",
+    "contact_human_agent",
+    "get_refund",
+    "payment_issue",
+    "track_order",
+    "track_refund"
+  ]
+}

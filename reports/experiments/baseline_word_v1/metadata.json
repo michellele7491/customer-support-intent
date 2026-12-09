@@ -1,0 +1,43 @@
+{
+  "config": {
+    "run_id": "baseline_word_v1",
+    "seed": 20261123,
+    "tfidf": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "sublinear_tf": true
+    },
+    "classifier": {
+      "C": 1.0,
+      "max_iter": 1000,
+      "solver": "lbfgs"
+    }
+  },
+  "python": "3.9.6",
+  "platform": "macOS-14.1.2-arm64-arm-64bit",
+  "sklearn": "1.6.1",
+  "numpy": "2.0.2",
+  "joblib": "1.5.1",
+  "source_sha256": "7d0a694e9cee9524a9fae1752fa4829b6c95dc9c940cdce6c83c45173adbae68",
+  "split_hashes": {
+    "train.jsonl": "b4a931fe5e60cc6d9442c27b780ba193a68cae2a6d57f787b540693f863201fc",
+    "validation.jsonl": "d1ca85513f13147f89841661b2e3da030144bbb9dc36b7a8719495bee353b21b"
+  },
+  "model_sha256": "799f4212fdb079542f44f2c52a4bf9aa1af441b2aed3018050930fd0bec9714f",
+  "labels": [
+    "cancel_order",
+    "change_shipping_address",
+    "check_refund_policy",
+    "contact_human_agent",
+    "get_refund",
+    "payment_issue",
+    "track_order",
+    "track_refund"
+  ],
+  "test_evaluated": false,
+  "serialization_prediction_check": "passed",
+  "score_calibrated": false
+}

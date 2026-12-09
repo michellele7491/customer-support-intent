@@ -1,0 +1,293 @@
+{
+  "scope": {
+    "labels_file": "labels_accepted_v1.json",
+    "sha256": "395aa58ce827864a527b86fa376cf608e948042afd2abd4d0d7969d6581a31c9",
+    "candidate_sha256": "453fd5222f09ac952ef1f41bf75dbae6b12ae0f37b65f3cdfc11451da2199ee7",
+    "independent_human_review": false,
+    "counts": {
+      "reviewed": 80,
+      "pending": 0,
+      "uncertain": 0
+    },
+    "model_predictions_seen_before_acceptance": false,
+    "evaluation_scope": "Synthetic challenge set with delegated label approval; not independent real-world test"
+  },
+  "device": "cpu",
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "transformers": "4.57.6",
+  "max_length": 96,
+  "batch_size": 8,
+  "script_sha256": "7691acba97ca711fd753ef5a84b18dcf0e3b5db90e075d4637a715e46e3b8140",
+  "models": {
+    "bert_base_control_v2": {
+      "single_intent_n": 48,
+      "correct": 36,
+      "accuracy": 0.75,
+      "macro_f1": 0.7019345238095238,
+      "label_order": [
+        "cancel_order",
+        "change_shipping_address",
+        "check_refund_policy",
+        "contact_human_agent",
+        "get_refund",
+        "payment_issue",
+        "track_order",
+        "track_refund"
+      ],
+      "confusion_matrix": [
+        [
+          5,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          5
+        ]
+      ],
+      "slices": {
+        "ambiguous": {
+          "n": 12,
+          "correct": null
+        },
+        "multiple": {
+          "n": 10,
+          "correct": null
+        },
+        "negation": {
+          "n": 16,
+          "correct": 11
+        },
+        "out_of_scope": {
+          "n": 10,
+          "correct": null
+        },
+        "single_intent": {
+          "n": 32,
+          "correct": 25
+        }
+      },
+      "unsupported_action_n": 32,
+      "elapsed_seconds_including_tokenization": 10.606681751999986,
+      "truncated_n": 0,
+      "artifact_hashes": {
+        "config.json": "797c8f01a5c04d0f3480feaf2e910180191cb985a4e936533782bd8f83744985",
+        "model.safetensors": "4d0d76c58e0d34a8464863a88e03a329a2cced02453a1861ec73475e7565aea9",
+        "tokenizer_config.json": "1f92c93d2e31974acffab86d48e80a9357acb18c68346c5472ef1d12c72d5d77",
+        "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "tokenizer.json": "d542861653d0d204783c94395fdf32eef9e800d5fa565a2892c3f1375aa835e9",
+        "training_args.bin": "46d4cd4634b8664fee361b55c93906cdb0a642f6e99e80e416068d2233cb6f84"
+      }
+    },
+    "bert_base_aug_v2": {
+      "single_intent_n": 48,
+      "correct": 40,
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8325757575757575,
+      "label_order": [
+        "cancel_order",
+        "change_shipping_address",
+        "check_refund_policy",
+        "contact_human_agent",
+        "get_refund",
+        "payment_issue",
+        "track_order",
+        "track_refund"
+      ],
+      "confusion_matrix": [
+        [
+          5,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "slices": {
+        "ambiguous": {
+          "n": 12,
+          "correct": null
+        },
+        "multiple": {
+          "n": 10,
+          "correct": null
+        },
+        "negation": {
+          "n": 16,
+          "correct": 11
+        },
+        "out_of_scope": {
+          "n": 10,
+          "correct": null
+        },
+        "single_intent": {
+          "n": 32,
+          "correct": 29
+        }
+      },
+      "unsupported_action_n": 32,
+      "elapsed_seconds_including_tokenization": 5.815749742999969,
+      "truncated_n": 0,
+      "artifact_hashes": {
+        "config.json": "797c8f01a5c04d0f3480feaf2e910180191cb985a4e936533782bd8f83744985",
+        "model.safetensors": "5c99c51267a6e42fb5e20997811949b068a911cd43e2f6c99faf33d9f9e9cc6d",
+        "tokenizer_config.json": "1f92c93d2e31974acffab86d48e80a9357acb18c68346c5472ef1d12c72d5d77",
+        "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "tokenizer.json": "d542861653d0d204783c94395fdf32eef9e800d5fa565a2892c3f1375aa835e9",
+        "training_args.bin": "fb4309f4ef256c602a35c0aba76764ed05376ade6f66d8a0385865c1bce77ea7"
+      }
+    }
+  },
+  "paired": {
+    "fixed": 6,
+    "regressed": 2,
+    "both_wrong": 6
+  }
+}

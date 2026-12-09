@@ -1,0 +1,22 @@
+{
+  "config": {
+    "run_id": "bert_base_v1",
+    "model": "google-bert/bert-base-uncased",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "seed": 20261123,
+    "epochs": 3,
+    "batch_size": 16,
+    "eval_batch_size": 32,
+    "max_length": 96,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "fp16": true
+  },
+  "source_sha256": "4645eed027a704bdcfa510f3eb83567597d7f666b92a0c02cdbd1954ccd8a171",
+  "split_hashes": {
+    "train": "b4a931fe5e60cc6d9442c27b780ba193a68cae2a6d57f787b540693f863201fc",
+    "validation": "d1ca85513f13147f89841661b2e3da030144bbb9dc36b7a8719495bee353b21b"
+  },
+  "smoke": false
+}

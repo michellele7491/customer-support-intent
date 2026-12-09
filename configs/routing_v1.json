@@ -1,0 +1,25 @@
+{
+  "run_id": "routing_v1",
+  "source_run": "bert_base_aug_v2",
+  "note": "Department mapping and acceptance rules fixed before counting. No model is retrained or re-run; only saved predictions are re-aggregated.",
+  "departments": {
+    "orders_shipping": ["cancel_order", "change_shipping_address", "track_order"],
+    "refunds": ["check_refund_policy", "get_refund", "track_refund"],
+    "payments": ["payment_issue"],
+    "general_support": ["contact_human_agent"]
+  },
+  "routing_rule": "department with the highest summed softmax probability; when probabilities are not saved, the department of the top intent",
+  "manual_triage": "general_support queue handles out-of-scope, ambiguous and low-confidence messages",
+  "unsupported_slices": {
+    "ambiguous": "correct if routed to general_support (manual triage)",
+    "out_of_scope": "correct if routed to general_support (manual triage)",
+    "multiple": "acceptable if routed to general_support or to any department of the expected intents"
+  },
+  "thresholds_reported": [0.5, 0.7, 0.9],
+  "threshold_policy": "descriptive only: department score below the threshold goes to manual triage; no threshold is selected on challenge_v1",
+  "sets": {
+    "validation": "reports/experiments/bert_base_aug_v2/validation_predictions.jsonl",
+    "test": "reports/experiments/test_final_v1/predictions.jsonl",
+    "challenge_v1": "reports/experiments/challenge_v1/bert_base_aug_v2_predictions.jsonl"
+  }
+}
