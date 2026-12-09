@@ -94,13 +94,36 @@ Toàn bộ luồng cũng có dạng notebook, chạy theo thứ tự; chi tiết
 
 Model được chọn trên validation và challenge. Test chỉ chạy một lần sau khi đã chốt model.
 
+## Tải model
+
+Trọng số không nằm trong repository. Model đã chốt (`bert_base_aug_v2`, 434 MB) ở Google Drive:
+
+**[bert_base_aug_v2 trên Google Drive](https://drive.google.com/drive/folders/14fOvzsQShwaRloiBTr_0lS8mGEZJagSw?usp=sharing)**
+
+Tải cả thư mục và giữ nguyên cấu trúc, không đổi tên tệp:
+
+```
+bert_base_aug_v2/
+├── COMPLETE.json          # manifest: SHA-256 của từng tệp trong model/
+└── model/
+    ├── model.safetensors
+    ├── config.json
+    ├── tokenizer.json
+    ├── tokenizer_config.json
+    ├── special_tokens_map.json
+    ├── vocab.txt
+    └── training_args.bin
+```
+
+SHA-256 của `model.safetensors` khớp `model_sha256` trong `configs/test_final_v1.json`, tức đúng model đã chạy test. Thư mục chỉ gồm model cuối, không kèm checkpoint trung gian hay log huấn luyện.
+
 ## Chạy API và web
 
-Cần thư mục run `bert_base_aug_v2` hoàn chỉnh (có `COMPLETE.json` và `model/`). Khi khởi động, API kiểm SHA-256 của trọng số với `configs/test_final_v1.json` và từ chối chạy nếu sai phiên bản.
+Cần thư mục `bert_base_aug_v2` ở mục trên. Khi khởi động, API kiểm SHA-256 của mọi tệp trong `model/` theo `COMPLETE.json`, đối chiếu trọng số với `configs/test_final_v1.json` và từ chối chạy nếu sai phiên bản.
 
 ```bash
 python -m pip install -r requirements-serve.txt
-export MODEL_RUN_DIR="/path/to/customer-support-runs/bert_base_aug_v2"
+export MODEL_RUN_DIR="/path/to/bert_base_aug_v2"
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --no-access-log
 ```
 
